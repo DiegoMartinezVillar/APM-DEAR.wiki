@@ -8,28 +8,28 @@
 
 _Courier_
 
-     - Scan QR code to view package details via AR
-     - Establish efficient route for package delivery and give directions with the help of AR
-     - _Sort packages easily by scanning QR code (???_
+    * Scan QR code to view package details via AR
+    * Establish efficient route for package delivery and give directions with the help of AR
+    * ???Sort packages easily by scanning QR code (???
 
 _Client_
 
-     - View real-time location of one or multiple packages
-     - Set and receive alarms and notifications in multiple channels (native mobile notification, text message, email, social media...) of a package
-     - Customize time range of package arrival, pick-up point and notes/instructions for the courier _(chat??)_
+    * View real-time location of one or multiple packages
+    * Set and receive alarms and notifications in multiple channels (native mobile notification, text message, email, social media...) of a package
+    * Customize time range of package arrival, pick-up point and notes/instructions for the courier (_chat??_)
 
 * __Critical & non-critical activities__:
 
 _Critical_
 
-    - View of package details and route using AR -> Diego
-    - Creation of notifications -> María
-    - Display of package location -> Eliseo
-    - Plan delivery route
-    - Design cohesive appearance, including color palette, icons, graphics, images...
+    * View of package details and route using AR -> Diego
+    * Creation of notifications -> María
+    * Display of package location -> Eliseo
+    * Plan delivery route
+    * Design cohesive appearance, including color palette, icons, graphics, images...
 
 _Non-critical_
 
-    - Let client customize details of package delivery
-    - Chat with courier
-    - Optimize UX
+    * Let client customize details of package delivery
+    * Chat with courier
+    * Optimize UX
