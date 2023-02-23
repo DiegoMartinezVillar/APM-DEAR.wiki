@@ -68,3 +68,13 @@ All these applications are similar in their basic functionalities. deAR provides
 An initial approach could be as follows:
 
 ![comms_architecture](https://user-images.githubusercontent.com/71774266/220919392-6a52722b-df33-4b4f-8d31-4fdba40156e1.png)
+
+The system is designed to communicate with two types of clients, couriers and package recipients. This involves sending status updates, delivery confirmations, and other relevant information to couriers and recipients via the system's user interface and the messaging platform.
+
+In addition to interfacing with various APIs for social media and data sources, the system also integrates with three Google services:
+
+* **Google Maps**: The integration with Google Maps is used to provide location-based services, such as real-time tracking of couriers and packages, optimizing delivery routes, and providing directions to package recipients.
+
+* **ARCore**: The integration with ARCore, which is a platform for building augmented reality (AR) experiences, is used to enhance the user experience of the system. For example, the system uses ARCore to overlay delivery information onto a live camera feed, allowing delivery drivers to easily find the correct recipient.
+
+* **Gmail**: The integration with Gmail is used to manage email communications between the system and clients, such as sending order confirmations, delivery notifications, and support messages.
