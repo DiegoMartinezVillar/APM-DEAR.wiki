@@ -11,7 +11,7 @@
     * Scan code (could be a QR) to view package details via AR
     * Establish efficient route for package delivery and give directions with the help of AR\
 ![example_3](https://user-images.githubusercontent.com/55492981/220965862-9e49092c-4dbe-4c8f-8aa6-5006397f1c4f.gif)
-    * ???Sort packages easily by scanning QR code (???\
+    * Sort packages easily by scanning QR code\
 ![example_5](https://user-images.githubusercontent.com/55492981/220965865-185249ad-caac-45b6-9fb7-4b3443d0b7f2.png)
 
 
@@ -21,7 +21,7 @@
 ![example_1](https://user-images.githubusercontent.com/55492981/220965853-507348ff-ff91-448e-b8da-0bb95b20c38a.gif)
 
     * Set and receive alarms and notifications in multiple channels (native mobile notification, text message, email, social media...) of a package
-    * Customize time range of package arrival, pick-up point and notes/instructions for the courier (_chat??_)
+    * Customize time range of package arrival, pick-up point and notes/instructions for the courier (chat)
 
 * __Critical & non-critical tasks__:
 
