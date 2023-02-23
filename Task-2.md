@@ -5,6 +5,8 @@ The target client for this application will be composed of __individuals from ag
 There are now a multitude of mobile applications for tracking package shipments. However, we focus on 5 of the most prominent ones. They are the following:
 
 ### 17Track
+
+Available for [Android](https://play.google.com/store/apps/details?id=yqtrack.app&cjevent=e765d2ebb39711ed825300a00a18b8f9) and [iOS](https://apps.apple.com/us/app/all-in-one-package-tracking/id1004956012).
 ![image](https://user-images.githubusercontent.com/55492981/220968011-9e24002a-2484-44ae-affa-43e06b032662.png)
 
 ### AfterShip Package Tracker
