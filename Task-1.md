@@ -28,6 +28,7 @@
 
     _Non-critical_
     * Notifications: creation and customization -> María
+    * Integration with social media -> María
     * Client customization of package delivery: leave at door, call before arrival... -> María
     * Design cohesive appearance, including color palette, icons, charts, images... -> All
     * Optimize UX -> All
