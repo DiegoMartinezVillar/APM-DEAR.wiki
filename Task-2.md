@@ -60,6 +60,12 @@ The app comes in a free version that displays ads and has a cap on tracking quot
 
 ![image](https://user-images.githubusercontent.com/55492981/220970109-960bd764-a3d3-401e-8be1-575e1ec73d26.png)
 
+### Main conclussion
+
+All these applications are similar in their basic functionalities. deAR provides these utilities as well, but also seeks to be useful for both the delivery person and the person waiting for the package, something that differentiates it from the others. Also a differentiating factor is the use of AR technologies to assist the delivery, as well as real-time tracking for ALL deliveries. 
+
+Translated with www.DeepL.com/Translator (free version)
+
 ## Communications architecture
 An initial approach could be as follows:
 
