@@ -36,6 +36,12 @@ Available for [Android](https://play.google.com/store/apps/details?id=com.metals
 
 Available for [Android](https://play.google.com/store/apps/details?id=com.brightstripe.parcels&cjevent=cb335c7bb39811ed802d18630a18ba72) and [iOS](https://apps.apple.com/us/app/packages-track-your-parcels/id1229071393).
 
+Parcels provides a clean and convenient user interface for tracking your orders from multiple postal and courier services. You can add track-codes manually or via barcodes and the app also supports auto-detection of carriers and automatic ID of tracking numbers from your clipboard.
+
+In addition to manual tracking, the app offers the ability to import orders from popular shopping websites like Amazon and eBay. The tracking interface can be customized with sorting filters available in the settings.
+
+The app comes in a free version that displays ads and has a cap on tracking quotas. For an ad-free experience with automatic push notifications and unlimited package tracking, you can upgrade to the premium version through monthly or annual subscriptions.
+
 ![image](https://user-images.githubusercontent.com/55492981/220970109-960bd764-a3d3-401e-8be1-575e1ec73d26.png)
 
 ## Communications architecture
