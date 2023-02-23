@@ -18,11 +18,21 @@ The app comes in both free and premium versions. The free version allows you to 
 
 Available for [Android](https://play.google.com/store/apps/details?id=com.aftership.AfterShip&cjevent=5ed8ffd1b39811ed82eb00ac0a18ba74) and [iOS](https://apps.apple.com/cy/app/aftership-package-tracker/id507014023).
 
+With AfterShip, you can receive real-time alerts about your delivery by simply entering a tracking number and carrier details.
+
+The app makes it easy to track shipments with over 700 couriers, set up notifications as packages pass through various checkpoints, and view progress on maps. You can also import tracking numbers directly from your linked email account. AfterShip is free for personal use.
+
 ![image](https://user-images.githubusercontent.com/55492981/220968153-895ad7cb-40f6-45f4-8f84-1f392697ca5d.png)
 
 ### Pkge.net
 
 Available for [Android](https://play.google.com/store/apps/details?id=net.pkge.pkge&cjevent=8e989d75b39811ed802d18630a18ba72) and [iOS](https://apps.apple.com/in/app/parcel-tracking-pkge-net/id1397865865?mt=8&ign-mpt=uo%3D4).
+
+Pkge.net is a useful app that offers accurate and unified information on domestic and international shipments across 700+ carriers, including FedEx, USPS, and DHL.
+
+You can track the delivery status of your packages in real-time from within the app, and it also supports automatic search and import of tracking numbers from popular e-commerce platforms like Amazon and eBay.
+
+The free version of the app displays ads and allows you to track up to 15 parcels simultaneously. You can get location updates with manual track-code inputs and estimated delivery dates. For access to premium features like push notifications and unlimited tracking, you can choose to pay for an annual subscription or make a one-time purchase.
 
 ![image](https://user-images.githubusercontent.com/55492981/220968251-8f5d5126-9d59-4c02-8882-aaab7c959c9d.png)
 
