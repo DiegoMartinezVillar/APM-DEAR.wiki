@@ -30,6 +30,12 @@ Available for [Android](https://play.google.com/store/apps/details?id=net.pkge.p
 
 Available for [Android](https://play.google.com/store/apps/details?id=com.metalsoft.trackchecker_mobile&cjevent=ba4031f0b39811ed836149b80a18b8f7) and [iOS](https://apps.apple.com/us/app/trackchecker-package-tracker/id576182327).
 
+TrackChecker provides a unified interface for tracking packages in real-time from over 600 postal services worldwide. To use the app, you need to configure it for supported carriers based on your location. The app offers various sorting modes for shipment tracking by events, description, alert dates, and more.
+
+You can easily add track codes manually and set up color-coded tracking labels to receive alerts for a specified duration. Other features include auto-detection of carriers (where possible), barcode scanner support, and an "on-the-way" days counter.
+
+TrackChecker is free for personal use, with optional in-app purchases available for donation purposes.
+
 ![image](https://user-images.githubusercontent.com/55492981/220968373-d47664d4-e0b8-4212-84cd-187834f2d958.png)
 
 ### Parcels
