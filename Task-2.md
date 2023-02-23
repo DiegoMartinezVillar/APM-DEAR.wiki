@@ -7,6 +7,11 @@ There are now a multitude of mobile applications for tracking package shipments.
 ### 17Track
 
 Available for [Android](https://play.google.com/store/apps/details?id=yqtrack.app&cjevent=e765d2ebb39711ed825300a00a18b8f9) and [iOS](https://apps.apple.com/us/app/all-in-one-package-tracking/id1004956012).
+
+17Track simplifies deliveries and logistics by displaying location information and delivery status for over 700 shipping carriers in a customizable interface. To use the app, you will need to create an account and it also offers push notifications for updated parcel statuses.
+
+The app comes in both free and premium versions. The free version allows you to monitor up to 40 packages simultaneously, while the Standard plan offers a 100 tracking quota limit for $2.99 per month and the Premium plan offers a 200 tracking quota limit for $4.99 per month.
+
 ![image](https://user-images.githubusercontent.com/55492981/220968011-9e24002a-2484-44ae-affa-43e06b032662.png)
 
 ### AfterShip Package Tracker
