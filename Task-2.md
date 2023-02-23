@@ -1,5 +1,5 @@
 ## Target
-The target client for this application will be composed of _individuals from ages mainly ranging from 16 to 50 years_, with _no clear distinction of gender or race_. However, it is expected that the _socio-economic status will be around middle and upper income_, since lower rents are not common purchasers in this application domain.
+The target client for this application will be composed of __individuals from ages mainly ranging from 16 to 50 years__, with _no clear distinction of gender or race_. However, it is expected that the __socio-economic status will be around middle and upper income__, since lower rents are not common purchasers in this application domain.
 ## Market study
 
 ## Communications architecture
