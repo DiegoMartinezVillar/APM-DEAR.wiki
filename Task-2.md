@@ -4,9 +4,6 @@ The target client for this application will be composed of __individuals from ag
 ## Market study
 There are now a multitude of mobile applications for tracking package shipments. However, we focus on 5 of the most prominent ones. They are the following:
 
-### Shop
-![image](https://user-images.githubusercontent.com/55492981/220967890-6ac6afc8-9920-4272-9227-72ac46ddedfe.png)
-
 ### 17Track
 ![image](https://user-images.githubusercontent.com/55492981/220968011-9e24002a-2484-44ae-affa-43e06b032662.png)
 
@@ -18,6 +15,9 @@ There are now a multitude of mobile applications for tracking package shipments.
 
 ### TrackChecker
 ![image](https://user-images.githubusercontent.com/55492981/220968373-d47664d4-e0b8-4212-84cd-187834f2d958.png)
+
+### Parcels
+![image](https://user-images.githubusercontent.com/55492981/220970109-960bd764-a3d3-401e-8be1-575e1ec73d26.png)
 
 ## Communications architecture
 An initial approach could be as follows:
