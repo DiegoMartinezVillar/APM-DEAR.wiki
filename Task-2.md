@@ -1,6 +1,11 @@
 ## Target
 The target client for this application will be composed of __individuals from ages mainly ranging from 16 to 50 years__, with __no clear distinction of gender or race__. However, it is expected that the __socio-economic status will be around middle and upper income__, since lower rents are not common purchasers in this application domain.
 ## Market study
+![image](https://user-images.githubusercontent.com/55492981/220967890-6ac6afc8-9920-4272-9227-72ac46ddedfe.png)
+![image](https://user-images.githubusercontent.com/55492981/220968011-9e24002a-2484-44ae-affa-43e06b032662.png)
+![image](https://user-images.githubusercontent.com/55492981/220968153-895ad7cb-40f6-45f4-8f84-1f392697ca5d.png)
+![image](https://user-images.githubusercontent.com/55492981/220968251-8f5d5126-9d59-4c02-8882-aaab7c959c9d.png)
+![image](https://user-images.githubusercontent.com/55492981/220968373-d47664d4-e0b8-4212-84cd-187834f2d958.png)
 
 ## Communications architecture
 An initial approach could be as follows:
