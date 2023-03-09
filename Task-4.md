@@ -2,13 +2,16 @@ UI editor views.
 
 ### Client
 
+Log In:
+![image](https://user-images.githubusercontent.com/55492981/224125815-e370f204-598f-4452-a7ff-26677b76a8b7.png)
+
+
 ### Courier
 
 ### Common
 
 Profile:
-![image](https://user-images.githubusercontent.com/55492981/224124970-e4a75b74-81ea-4a1a-8ac0-034e83a62700.png)
+![image](https://user-images.githubusercontent.com/55492981/224125904-3e101824-8bfa-48ca-992d-939b7b7f9496.png)
 
 Chat:
-![image](https://user-images.githubusercontent.com/55492981/224125289-0c3e880c-6d41-4d51-b8e2-c4d38d75fadb.png)
-
+![image](https://user-images.githubusercontent.com/55492981/224126006-dddbd03b-0614-4ec8-9365-bc4b30a2a826.png)
