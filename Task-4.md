@@ -12,7 +12,7 @@ Sign Up:
 
 Current trackings:
 
-![client_current_trackings](https://user-images.githubusercontent.com/71774266/224143973-2e746f3f-a8e0-4b4c-9435-39dcdbebe747.png)
+![client_current_trackings](https://user-images.githubusercontent.com/71774266/224161881-fa4e8b87-cc45-40f2-9b0b-92ffb8e2d2f8.png)
 
 Tracking details:
 
