@@ -3,20 +3,67 @@ UI editor views.
 ### Client
 
 Log In:
-![image](https://user-images.githubusercontent.com/55492981/224126145-6009fc77-e272-4938-855b-c9ff463a85f2.png)
+
+![client_log_in](https://user-images.githubusercontent.com/55492981/224126145-6009fc77-e272-4938-855b-c9ff463a85f2.png)
 
 Sign Up:
-![image](https://user-images.githubusercontent.com/55492981/224126300-fba8d3d1-b6f3-4420-9379-678a822083a4.png)
+
+![client_sign_up](https://user-images.githubusercontent.com/71774266/224143088-bc94e51b-3126-4605-b94d-06fe17fbf773.png)
+
+Current trackings:
+
+![client_current_trackings](https://user-images.githubusercontent.com/71774266/224143973-2e746f3f-a8e0-4b4c-9435-39dcdbebe747.png)
+
+Tracking details:
+
+![client_tracking_details](https://user-images.githubusercontent.com/71774266/224158137-c211e25d-c727-4e4b-aab5-fc188f9fd443.png)
+
+Tracking details map:
+
+![client_tracking_details_map](https://user-images.githubusercontent.com/71774266/224157298-437b1a1e-228f-4e94-9dd3-2e9b306dfd11.png)
+
+Add tracking:
+
+![add_tracking](https://user-images.githubusercontent.com/71774266/224149361-5cd76c0b-a95a-4f4f-9924-4c6d347789db.png)
 
 ### Courier
 
 Log In:
-![image](https://user-images.githubusercontent.com/55492981/224126451-83f28fab-ee28-4ff3-b17d-5e36b24b863e.png)
+
+![courier_log_in](https://user-images.githubusercontent.com/71774266/224150010-9eabbafd-3796-495b-820b-d0fab17b2f51.png)
+
+Next trackings:
+
+![courier_next_trackings](https://user-images.githubusercontent.com/71774266/224158478-b4af1ea8-3f78-4840-9898-2646489c5038.png)
+
+Tracking details:
+
+![courier_tracking_details](https://user-images.githubusercontent.com/71774266/224152394-dcba1a3a-b73f-4506-9110-da93fb715daa.png)
+
+Tracking details map:
+
+![courier_tracking_details_map](https://user-images.githubusercontent.com/71774266/224157847-3bfda3fe-8cb9-4560-ac62-0fae1a5847da.png)
+
+AR Delivery:
+
+![courier_ar_delivery](https://user-images.githubusercontent.com/71774266/224153206-f12e887a-83eb-4abb-8ed6-a1700a407920.png)
+
+AR Scanner:
+
+![courier_ar_scanner](https://user-images.githubusercontent.com/71774266/224155028-3a191113-71a2-4ef3-b32a-dbe57b263a2a.png)
+
+Delivery confirmation:
+
+![courier_delivery_confirmation](https://user-images.githubusercontent.com/71774266/224155797-716c8702-cd93-4310-aa22-5b97aac99f7b.png)
 
 ### Common
 
-Profile:
-![image](https://user-images.githubusercontent.com/55492981/224125904-3e101824-8bfa-48ca-992d-939b7b7f9496.png)
-
 Chat:
-![image](https://user-images.githubusercontent.com/55492981/224126006-dddbd03b-0614-4ec8-9365-bc4b30a2a826.png)
+
+![chat](https://user-images.githubusercontent.com/71774266/224156081-038f2e09-25cb-484a-ac97-21dc069f6073.png)
+
+Profile:
+
+![image](https://user-images.githubusercontent.com/71774266/224156872-86aa2ae1-9275-4c3e-806e-b9869b5abd20.png)
+
+
