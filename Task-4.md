@@ -3,8 +3,7 @@ UI editor views.
 ### Client
 
 Log In:
-![image](https://user-images.githubusercontent.com/55492981/224125815-e370f204-598f-4452-a7ff-26677b76a8b7.png)
-
+![image](https://user-images.githubusercontent.com/55492981/224126145-6009fc77-e272-4938-855b-c9ff463a85f2.png)
 
 ### Courier
 
