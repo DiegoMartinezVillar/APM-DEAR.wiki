@@ -4,7 +4,7 @@ UI editor views.
 
 Log In:
 
-![client_log_in](https://user-images.githubusercontent.com/55492981/224126145-6009fc77-e272-4938-855b-c9ff463a85f2.png)
+![client_log_in](https://user-images.githubusercontent.com/71774266/224160252-b0ed6211-d483-458d-8dda-d1148e500790.png)
 
 Sign Up:
 
