@@ -20,7 +20,7 @@ _for each activity: description of its status general tasks to be performed in e
 * **Tracking Details Map:** the central part of the screen is a fragment that changes its state showing the real time location of the shipment.
 * **AR Delivery:**
 * **AR Scanner:**
-* **Delivery Confirmation:**
+* **Delivery Confirmation:** central part of the screen (where the client has to sign) is a fragmaent.
 
 ## Common
 * **Profile:** the screen has a fragment with the customer's shipment history.
