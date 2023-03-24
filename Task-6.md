@@ -18,9 +18,9 @@ _for each activity: description of its status general tasks to be performed in e
 * **Pending Shipments:** the entire screen is a single fragment containing several items.
 * **Tracking Details:** the central part of the screen is a fragment that changes its state as the real shipment does.
 * **Tracking Details Map:** the central part of the screen is a fragment that changes its state showing the real time location of the shipment.
-* **AR Delivery:**
-* **AR Scanner:**
-* **Delivery Confirmation:** central part of the screen (where the client has to sign) is a fragmaent.
+* **AR Delivery:** no fragment required.
+* **AR Scanner:** no fragment required.
+* **Delivery Confirmation:** central part of the screen (where the client has to sign) is a fragment.
 
 ## Common
 * **Profile:** the screen has a fragment with the customer's shipment history.
