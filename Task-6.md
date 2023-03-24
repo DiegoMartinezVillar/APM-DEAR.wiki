@@ -14,14 +14,14 @@ _for each activity: description of its status general tasks to be performed in e
 * **Add Tracking:**
 
 ## Courier
-* **AR Delivery:**
-* **AR Scanner:**
 * **Log In:**
+* **Pending Shipments:**
 * **Tracking Details:**
 * **Tracking Details Map:**
+* **AR Delivery:**
+* **AR Scanner:**
 * **Delivery Confirmation:**
-* **Pending Shipments:**
 
 ## Common
-* **Chat:**
 * **Profile:**
+* **Chat:**
