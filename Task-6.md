@@ -2,6 +2,22 @@
 
 _for each activity: description of its status general tasks to be performed in each case_
 
+* **AddTracking:**:
+* **ARDelivery:**:
+* **ARScanner:**:
+* **Chat:**:
+* **Client Log In:**:
+* **Client Sign Up:**:
+* **Client Tracking Details:**:
+* **Client Tracking Details Map:**:
+* **Courier Log In:**:
+* **Courier Tracking Details:**:
+* **Courier Tracking Details Map:**:
+* **Current Trackings:**:
+* **Delivery Confirmation:**:
+* **Pending Shipments:**:
+* **Profile:**:
+
 # Division into fragments
 
 ## Client
