@@ -8,14 +8,14 @@ _for each activity: description of its status general tasks to be performed in e
 
 * **Log In:**
 * **Sign Up:**
-* **Current Trackings:**
+* **Current Trackings:** the entire screen is a single fragment containing several items.
 * **Tracking Details:**
 * **Tracking Details Map:**
 * **Add Tracking:**
 
 ## Courier
 * **Log In:**
-* **Pending Shipments:**
+* **Pending Shipments:** the entire screen is a single fragment containing several items.
 * **Tracking Details:**
 * **Tracking Details Map:**
 * **AR Delivery:**
