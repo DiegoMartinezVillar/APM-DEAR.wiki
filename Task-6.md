@@ -8,9 +8,11 @@
 
 * **ARDelivery:**
 
-* **ARScanner:**
-  Activity which shows the user's back camera input and allows the user to scan multiple package codes and show via AR its info. The user can 
+  Activity that displays the AR route to the selected package, helping the courier reach the destination.
 
+* **ARScanner:**
+
+  Activity that shows the user's back camera and allows the user to scan multiple package codes and show its info via AR. The app will automatically sort the packages to optimize the delivery route for the courier.
 
 * **Chat:**
 
@@ -70,7 +72,7 @@
 
   If the `x` button corresponding one tracking is clicked, a modal dialog window is shown, giving the user the option to confirm the deletion of the tracking or cancel it.
 
-  If the an activity's tracking code is clicked, the user is redirected to the `ClientTrackingDetails` corresponding activity.
+  If the activity's tracking code is clicked, the user is redirected to the `ClientTrackingDetails` corresponding activity.
 
 * **DeliveryConfirmation:**
 
@@ -79,7 +81,15 @@
   Upon clicking the `Clear` button, any content inside the signature's container will be removed.
 
   Upon clicking the `Confirm` button, the user is redirected to the `PendingShipments` activity.
+
 * **PendingShipments:**
+
+  Activity with a list of the courier's next deliveries, grouped by route, with a `Scan` button.
+
+  If the activity's tracking code is clicked, the user is redirected to the `CourierTrackingDetails` corresponding activity.
+
+  If the `Scan` button is clicked, the user is redirected to the `ARScanner` activity.
+
 * **Profile:**
 
   The `Profile` activity is accessible from the side menu. It displays information about the user in the form of name, email and past trackings history. From each of the history entries, the `ClientTrackingDetails` activity can be accessed.
@@ -90,7 +100,7 @@
 
 * **Log In:** no fragment required.
 * **Sign Up:** no fragment required.
-* **Current Trackings:** the entire screen is a single fragment containing several items.
+* **Current Trackings:** the entire screen is a single fragment containing several items which are fragments as well.
 * **Tracking Details:** the central part of the screen is a fragment that changes its state as the real shipment does.
 * **Tracking Details Map:** the central part of the screen is a fragment with a map that changes its state showing the real time location of the shipment.
 * **Add Tracking:** no fragment required.
