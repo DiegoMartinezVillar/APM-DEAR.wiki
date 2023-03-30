@@ -56,6 +56,12 @@ _for each activity: description of its status, general tasks to be performed in 
   If the chat button is clicked, the user is redirected to the `Chat` activity.
 * **CurrentTrackings:**
 * **DeliveryConfirmation:**
+
+  Activity in which the delivery confirmation is done using the receiver's signature.
+
+  Upon clicking the `Clear` button, any content inside the signature's container will be removed.
+
+  Upong clicking the `Confirm` button, the user is redirected to the `PendingShipments` activity.
 * **PendingShipments:**
 * **Profile:**
 
