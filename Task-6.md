@@ -34,9 +34,11 @@ Activity for client Log In. It has two input fields, one for the email and one f
 * **CourierLogIn:**
 * **CourierTrackingDetails:**
 
-  Activity with the details of a package with its basic information, delivery details such as address, receiver, additional information..., a button to check the delivery route on a map and a section with the receiver's contact details, which enables you to call him or chat with him.
+  Activity with the basic details of a package and a section with the courier's contact details, similar to `ClientTrackingDetails`, with a map with the package's live location.
 
-  Upon clicking on the `Live Route` button, the user is redirected to the `CourierTrackingDetailsMap` activity.
+  Upon clicking the `Confirm` button, the user is redirected to the `DeliveryConfirmation` activity.
+
+  If the chat button is clicked, the user is redirected to the `Chat` activity.
 * **CourierTrackingDetailsMap:**
 * **CurrentTrackings:**
 * **DeliveryConfirmation:**
