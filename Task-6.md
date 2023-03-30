@@ -4,9 +4,10 @@ _for each activity: description of its status, general tasks to be performed in 
 
 * **AddTracking:**
   
-  Activity with an input field to fetch an existing package delivery, which can be customized with an alias, and a button that adds said delivery to the client current trackings.
+Activity with an input field to fetch an existing package delivery, which can be customized with an alias, and a button that adds said delivery to the client current trackings.
 
-  After adding the package, the user is returned to the `Current Trackings` activity.
+After adding the package, the user is returned to the `Current Trackings` activity.
+
 * **ARDelivery:**
 * **ARScanner:**
 * **Chat:**
