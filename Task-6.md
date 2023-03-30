@@ -12,7 +12,7 @@
 
 * **ARScanner:**
 
-  Activity that shows the user's back camera and allows the user to scan multiple package codes and show its info via AR. The app will automatically sort the packages to optimize the delivery route for the courier.
+  Activity that shows the user's back camera and allows the user to scan multiple package codes and show its info via AR. The app will automatically sort the packages to optimize the delivery route for the courier. There's a button with a camera icon that, if clicked, freezes the camera to easily read the info of a package easily.
 
 * **Chat:**
 
