@@ -14,9 +14,9 @@ After adding the package, the user is returned to the `Current Trackings` activi
 * **ClientLogIn:**
   
 Activity for client Log In. It has two input fields, one for the email and one for the password. By clicking on the `Log In` button, if the credentials are correct, the user is taken to the `CurrentTrackings` activity. in case the account does not exist or there is a problem with the credentials, an appropriate error message will be given. alternatively, three other flows are considered:
-* by pressing the log_IN_WITH_GOOGLE button, a view for logging in with this type of account is opened.
-* by clicking on the ARE_YOU_AUTHORIZED button, the user moves to the ACTIVITY activity.
-* by pressing the sign_UP button, the user moves to the SIGN_UP activity.
+* By clicking the `Log In With Google` button, a view for logging in with this type of account is opened.
+* By clicking the `Are you an authorized courier?` button, the user moves to the `Courier Log In` activity.
+* By clicking the `Sign Up` button, the user moves to the `ClientSignUp` activity.
 
 * **ClientSignUp:**
 * **ClientTrackingDetails:**
