@@ -14,6 +14,10 @@ After adding the package, the user is returned to the `Current Trackings` activi
 * **Client Log In:**
 * **Client Sign Up:**
 * **Client Tracking Details:**
+  Activity with the details of a package with its basic information, the delivery status, scheduled arrival date, a button to view the package's location on a map and a section with the courier's contact details, which enables you to call him or chat with him.
+
+  Upon clicking on the `Locate` button, the user is redirected to the `Client Tracking Details Map` activity.
+  If the chat button is clicked, the user is redirected to the `Chat` activity.
 * **Client Tracking Details Map:**
 * **Courier Log In:**
 * **Courier Tracking Details:**
