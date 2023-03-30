@@ -11,6 +11,9 @@ After adding the package, the user is returned to the `CurrentTrackings` activit
 * **ARDelivery:**
 * **ARScanner:**
 * **Chat:**
+
+The activity view is common to the courier and the client. It has an input field to write messages and a button to send them. It is accessed from both `CourierTrackingDetails` and `ClientTrackingDetails`, allowing the user to return to this activity.
+
 * **ClientLogIn:**
   
 Activity for client Log In. It has two input fields, one for the email and one for the password. By clicking on the `Log In` button, if the credentials are correct, the user is taken to the `CurrentTrackings` activity. in case the account does not exist or there is a problem with the credentials, an appropriate error message will be given. alternatively, three other flows are considered: (1) By clicking the `Log In With Google` button, a view for logging in with this type of account is opened; (2) By clicking the `Are you an authorized courier?` button, the user moves to the `CourierLogIn` activity; (3) By clicking the `Sign Up` button, the user moves to the `ClientSignUp` activity.
