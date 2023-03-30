@@ -4,19 +4,27 @@ _for each activity: description of its status, general tasks to be performed in 
 
 * **AddTracking:**
   
-Activity with an input field to fetch an existing package delivery, which can be customized with an alias, and a button that adds said delivery to the client current trackings.
+  Activity with an input field to fetch an existing package delivery, which can be customized with an alias, and a button that adds said delivery to the client current trackings.
 
-After adding the package, the user is returned to the `CurrentTrackings` activity.
+  After adding the package, the user is returned to the `CurrentTrackings` activity.
 
 * **ARDelivery:**
 * **ARScanner:**
 * **Chat:**
 
-The activity view is common to the courier and the client. It has an input field to write messages and a button to send them. It is accessed from both `CourierTrackingDetails` and `ClientTrackingDetails`, allowing the user to return to this activity.
+  The activity view is common to the courier and the client. It has an input field to write messages and a button to send them. It is accessed from both `CourierTrackingDetails` and `ClientTrackingDetails`, allowing the user to return to this activity.
 
 * **ClientLogIn:**
   
-Activity for client Log In. It has two input fields, one for the email and one for the password. By clicking on the `Log In` button, if the credentials are correct, the user is taken to the `CurrentTrackings` activity. in case the account does not exist or there is a problem with the credentials, an appropriate error message will be given. alternatively, three other flows are considered: (1) By clicking the `Log In With Google` button, a view for logging in with this type of account is opened; (2) By clicking the `Are you an authorized courier?` button, the user moves to the `CourierLogIn` activity; (3) By clicking the `Sign Up` button, the user moves to the `ClientSignUp` activity.
+  Activity for client Log In. It has two input fields, one for the email and one for the password. By clicking on the `Log In` button, if the credentials are correct, the user is taken to the `CurrentTrackings` activity. In case the account does not exist or there is a problem with the credentials, an appropriate error message will be given.
+
+  Alternatively, three other flows are considered:
+
+    (1) By clicking the `Log In With Google` button, a view for logging in with this type of account is opened
+
+    (2) By clicking the `Are you an authorized courier?` button, the user moves to the `CourierLogIn` activity
+
+    (3) By clicking the `Sign Up` button, the user moves to the `ClientSignUp` activity.
 
 * **ClientSignUp:**
 * **ClientTrackingDetails:**
@@ -34,7 +42,7 @@ Activity for client Log In. It has two input fields, one for the email and one f
 * **CourierLogIn:**
 * **CourierTrackingDetails:**
 
-  Activity with the details of a delivery with its basic information such as the address, the receiver's name and phone number... It also includes a button to view the delivery route on a map and a section with the receiver's contact details, which enables you to call him or chat with him.
+  Activity with the details of a delivery with its basic information such as the address, the receiver's name, phone number... It also includes a button to view the delivery route on a map and a section with the receiver's contact details, which enables you to call him or chat with him.
 
   Upon clicking the `Confirm` button, the user is redirected to the `DeliveryConfirmation` activity.
 
