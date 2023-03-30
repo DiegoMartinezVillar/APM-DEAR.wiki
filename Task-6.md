@@ -25,6 +25,9 @@
     (3) By clicking the `Sign Up` button, the user moves to the `ClientSignUp` activity.
 
 * **ClientSignUp:**
+
+The activity has two input fields, one for the e-mail address and one for the password. By clicking on the `Sign Up` button, a user account is created and user is directed to `ClientCurrentTrackings` (which will be empty at the time of registration).
+
 * **ClientTrackingDetails:**
   
   Activity with the details of a package with its basic information, the delivery status, scheduled arrival date, a button to view the package's location on a map and a section with the courier's contact details, which enables you to call him or chat with him.
