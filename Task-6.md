@@ -12,7 +12,7 @@
 
 * **ARScanner:**
 
-  Activity that shows the user's back camera and allows the user to scan multiple package codes and show its info via AR. The app will automatically sort the packages to optimize the delivery route for the courier. There's a button with a camera icon that, if clicked, freezes the camera to easily read the info of a package easily.
+  Activity that shows the user's back camera and allows the user to scan multiple package codes and show its info via AR. The app will automatically sort the packages to optimize the delivery route for the courier. There's a `camera` button that, if clicked, freezes the camera to easily read the info of a package easily.
 
 * **Chat:**
 
@@ -70,7 +70,7 @@
 
   If the `+` button is clicked, the user is redirected to the `AddTracking` activity.
 
-  If the `x` button corresponding one tracking is clicked, a modal dialog window is shown, giving the user the option to confirm the deletion of the tracking or cancel it.
+  If the `x` button of one tracking is clicked, a modal dialog window is shown, giving the user the option to confirm the deletion of the tracking or cancel it.
 
   If the activity's tracking code is clicked, the user is redirected to the `ClientTrackingDetails` corresponding activity.
 
@@ -107,12 +107,12 @@
 
 ## Courier
 * **Log In:** no fragment required.
-* **Pending Shipments:** the entire screen is a single fragment containing several items.
+* **Pending Shipments:** the entire screen is a single fragment containing several items which are fragments as well.
 * **Tracking Details:** the central part of the screen is a fragment that changes its state as the real shipment does.
 * **Tracking Details Map:** the central part of the screen is a fragment with a map that changes its state showing the real time location of the shipment.
 * **AR Delivery:** the entire screen is a single fragment with a map.
 * **AR Scanner:** no fragment required.
-* **Delivery Confirmation:** central part of the screen, where the client has to sign, is a fragment.
+* **Delivery Confirmation:** the central part of the screen, where the client has to sign, is a fragment.
 
 ## Common
 * **Profile:** the screen has a fragment with the customer's shipment history.
