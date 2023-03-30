@@ -1,7 +1,5 @@
 # Division into components (and relationships)
 
-_for each activity: description of its status, general tasks to be performed in each case_
-
 * **AddTracking:**
   
   Activity with an input field to fetch an existing package delivery, which can be customized with an alias, and a button that adds said delivery to the client current trackings.
