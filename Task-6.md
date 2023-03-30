@@ -7,7 +7,11 @@
   After adding the package, the user is returned to the `CurrentTrackings` activity.
 
 * **ARDelivery:**
+
 * **ARScanner:**
+  Activity which shows the user's back camera input and allows the user to scan multiple package codes and show via AR its info. The user can 
+
+
 * **Chat:**
 
   The activity view is common to the courier and the client. It has an input field to write messages and a button to send them. It is accessed from both `CourierTrackingDetails` and `ClientTrackingDetails`, allowing the user to return to this activity.
