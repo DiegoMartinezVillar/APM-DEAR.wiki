@@ -41,6 +41,9 @@
 
   If the chat button is clicked, the user is redirected to the `Chat` activity.
 * **CourierLogIn:**
+
+  The activity has two input fields, one for the e-mail and one for the password. By clicking on the `Log In` button, the courier is directed to `PendingShipments`.
+
 * **CourierTrackingDetails:**
 
   Activity with the details of a delivery with its basic information such as the address, the receiver's name, phone number... It also includes a button to view the delivery route on a map and a section with the receiver's contact details, which enables you to call him or chat with him.
