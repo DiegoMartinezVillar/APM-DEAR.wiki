@@ -6,26 +6,26 @@ _for each activity: description of its status, general tasks to be performed in 
   
 Activity with an input field to fetch an existing package delivery, which can be customized with an alias, and a button that adds said delivery to the client current trackings.
 
-After adding the package, the user is returned to the `Current Trackings` activity.
+After adding the package, the user is returned to the `CurrentTrackings` activity.
 
 * **ARDelivery:**
 * **ARScanner:**
 * **Chat:**
 * **ClientLogIn:**
   
-Activity for client Log In. It has two input fields, one for the email and one for the password. By clicking on the `Log In` button, if the credentials are correct, the user is taken to the `CurrentTrackings` activity. in case the account does not exist or there is a problem with the credentials, an appropriate error message will be given. alternatively, three other flows are considered: (1) By clicking the `Log In With Google` button, a view for logging in with this type of account is opened; (2) By clicking the `Are you an authorized courier?` button, the user moves to the `Courier Log In` activity; (3) By clicking the `Sign Up` button, the user moves to the `ClientSignUp` activity.
+Activity for client Log In. It has two input fields, one for the email and one for the password. By clicking on the `Log In` button, if the credentials are correct, the user is taken to the `CurrentTrackings` activity. in case the account does not exist or there is a problem with the credentials, an appropriate error message will be given. alternatively, three other flows are considered: (1) By clicking the `Log In With Google` button, a view for logging in with this type of account is opened; (2) By clicking the `Are you an authorized courier?` button, the user moves to the `CourierLogIn` activity; (3) By clicking the `Sign Up` button, the user moves to the `ClientSignUp` activity.
 
 * **ClientSignUp:**
 * **ClientTrackingDetails:**
   
   Activity with the details of a package with its basic information, the delivery status, scheduled arrival date, a button to view the package's location on a map and a section with the courier's contact details, which enables you to call him or chat with him.
 
-  Upon clicking on the "Locate" button, the user is redirected to the `Client Tracking Details Map` activity.
+  Upon clicking on the `Locate` button, the user is redirected to the `ClientTrackingDetailsMap` activity.
 
   If the chat button is clicked, the user is redirected to the `Chat` activity.
 * **ClientTrackingDetailsMap:**
 
-  Activity with the basic details of a package and a section with the courier's contact details, similar to `Client Tracking Details`, with a map with the package's live location.
+  Activity with the basic details of a package and a section with the courier's contact details, similar to `ClientTrackingDetails`, with a map with the package's live location.
 
   If the chat button is clicked, the user is redirected to the `Chat` activity.
 * **CourierLogIn:**
@@ -33,7 +33,7 @@ Activity for client Log In. It has two input fields, one for the email and one f
 
   Activity with the details of a package with its basic information, delivery details such as address, receiver, additional information..., a button to check the delivery route on a map and a section with the receiver's contact details, which enables you to call him or chat with him.
 
-  Upon clicking on the "Live Route" button, the user is redirected to the `CourierTrackingDetailsMap` activity.
+  Upon clicking on the `Live Route` button, the user is redirected to the `CourierTrackingDetailsMap` activity.
 * **CourierTrackingDetailsMap:**
 * **CurrentTrackings:**
 * **DeliveryConfirmation:**
