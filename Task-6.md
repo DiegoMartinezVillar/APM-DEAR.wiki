@@ -20,11 +20,17 @@ Activity for client Log In. It has two input fields, one for the email and one f
 
 * **Client Sign Up:**
 * **Client Tracking Details:**
+  
   Activity with the details of a package with its basic information, the delivery status, scheduled arrival date, a button to view the package's location on a map and a section with the courier's contact details, which enables you to call him or chat with him.
 
-  Upon clicking on the `Locate` button, the user is redirected to the `Client Tracking Details Map` activity.
+  Upon clicking on the "Locate" button, the user is redirected to the `Client Tracking Details Map` activity.
+
   If the chat button is clicked, the user is redirected to the `Chat` activity.
 * **Client Tracking Details Map:**
+
+  Activity with the basic details of a package and a section with the courier's contact details, similar to `Client Tracking Details`, with a map with the package's live location.
+
+  If the chat button is clicked, the user is redirected to the `Chat` activity.
 * **Courier Log In:**
 * **Courier Tracking Details:**
 * **Courier Tracking Details Map:**
