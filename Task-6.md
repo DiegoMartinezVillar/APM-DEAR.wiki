@@ -69,6 +69,8 @@
 * **PendingShipments:**
 * **Profile:**
 
+  The `Profile` activity is accessible from the side menu. It displays information about the user in the form of name, email and past trackings history. From each of the history entries, the `ClientTrackingDetails` activity can be accessed.
+
 # Division into fragments
 
 ## Client
