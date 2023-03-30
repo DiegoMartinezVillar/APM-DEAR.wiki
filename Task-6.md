@@ -59,13 +59,22 @@
 
   If the chat button is clicked, the user is redirected to the `Chat` activity.
 * **CurrentTrackings:**
+
+  Activity with a list of the user's monitored trackings, each of them with its details and an `x` (delete) button. Additionally, there's a `+` (add) button.
+
+  If the `+` button is clicked, the user is redirected to the `AddTracking` activity.
+
+  If the `x` button corresponding one tracking is clicked, a modal dialog window is shown, giving the user the option to confirm the deletion of the tracking or cancel it.
+
+  If the an activity's tracking code is clicked, the user is redirected to the `ClientTrackingDetails` corresponding activity.
+
 * **DeliveryConfirmation:**
 
   Activity in which the delivery confirmation is done using the receiver's signature.
 
   Upon clicking the `Clear` button, any content inside the signature's container will be removed.
 
-  Upong clicking the `Confirm` button, the user is redirected to the `PendingShipments` activity.
+  Upon clicking the `Confirm` button, the user is redirected to the `PendingShipments` activity.
 * **PendingShipments:**
 * **Profile:**
 
