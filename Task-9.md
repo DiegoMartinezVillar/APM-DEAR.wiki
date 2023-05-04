@@ -10,7 +10,7 @@ Delivery logic is still pending, so changes in this regard have not been impleme
 ## Additional
 After analyzing the priority and feasibility of the features to be implemented, we have selected those that are of the highest priority with acceptable feasibility. 
 
-### QR Scan functionality has been implemented.
+### QR Scan functionality implemented.
 
 The scanner can be tested with the following QR codes:
 
@@ -19,6 +19,9 @@ The scanner can be tested with the following QR codes:
 
 In this case, a popup window is shown for each of the QRs on screen. Both popups might overlap, so one is shown on top of the other and the top one is removed when tapped outside of itself.
 
-### Courier auth has been implemented.
+### Courier auth implemented.
 
 The emails that can log in as Couriers have been restricted. To do this, we used the Room storage implementation and added the email ensemble.app.dear@gmail.com to an authorisedCouriers table. In this way, a courier account will only be able to log in as a courier, not as a client.
+
+
+The APK has also been updated to include these new features. It is available [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/master/app/build/outputs/apk/debug/app-debug.apk).
