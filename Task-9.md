@@ -18,3 +18,7 @@ The scanner can be tested with the following QR codes:
 <img src="https://user-images.githubusercontent.com/71774266/236281143-21ba3b83-33e5-47a2-9186-eee94e2c2c0f.png" width="200" height="200">
 
 In this case, a popup window is shown for each of the QRs on screen. Both popups might overlap, so one is shown on top of the other and the top one is removed when tapped outside of itself.
+
+### Courier auth has been implemented.
+
+The emails that can log in as Couriers have been restricted. To do this, we used the Room storage implementation and added the email "ensemble.app.dear@gmail.com" to an authorisedCouriers table. In this way, a courier account will only be able to log in as a courier, not as a client.
