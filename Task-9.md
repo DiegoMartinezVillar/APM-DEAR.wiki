@@ -8,7 +8,9 @@ Delivery logic is still pending, so changes in this regard have not been impleme
 ## Storage
 
 ## Additional
-QR Scan functionality has been implemented.
+After analyzing the priority and feasibility of the features to be implemented, we have selected those that are of the highest priority with acceptable feasibility. 
+
+### QR Scan functionality has been implemented.
 
 The scanner can be tested with the following QR codes:
 
