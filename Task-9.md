@@ -1,4 +1,9 @@
 ## Geolocation
+Geolocation functionality was previously implemented and commented in the previous task (Task 8).
+
+Quoting said task: `Currently, only the map in CourierTrackingDetailsMap has been implemented, since the corresponding client map (ClientTrackingDetailsMap) will be fairly similar to the courier one, so it was preferred focusing on developing only one class and then merge the changes into the missing map when the delivery logic is properly implemented.`
+
+Delivery logic is still pending, so changes in this regard have not been implemented yet.
 
 ## Storage
 
