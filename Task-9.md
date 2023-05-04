@@ -19,7 +19,7 @@ The scanner can be tested with the following QR codes:
 
 In this case, a popup window is shown for each of the QRs on screen. Both popups might overlap, so one is shown on top of the other and the top one is removed when tapped outside of itself.
 
-### Courier auth implemented (Issue [#39](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/39)).
+### Courier auth implemented (Issue [#39](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/39)) (Branch [feature/courier_auth](https://github.com/DiegoMartinezVillar/APM-DEAR/tree/feature/courier_auth)).
 
 The emails that can log in as Couriers have been restricted. To do this, we used the Room storage implementation and created a table that stores authorized emails for courier log in. In this way, a courier account will only be able to log in as a courier, not as a client.
 
