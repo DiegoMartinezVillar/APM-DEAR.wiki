@@ -21,4 +21,4 @@ In this case, a popup window is shown for each of the QRs on screen. Both popups
 
 ### Courier auth has been implemented.
 
-The emails that can log in as Couriers have been restricted. To do this, we used the Room storage implementation and added the email "ensemble.app.dear@gmail.com" to an authorisedCouriers table. In this way, a courier account will only be able to log in as a courier, not as a client.
+The emails that can log in as Couriers have been restricted. To do this, we used the Room storage implementation and added the email ensemble.app.dear@gmail.com to an authorisedCouriers table. In this way, a courier account will only be able to log in as a courier, not as a client.
