@@ -1,2 +1,9 @@
 ## Additional
 QR Scan functionality has been implemented.
+
+The scanner can be tested with the following QR codes:
+
+<img src="https://user-images.githubusercontent.com/71774266/236280999-eac04c87-8b7e-4f7e-99bc-05b1035842d2.png" width="200" height="200">
+<img src="https://user-images.githubusercontent.com/71774266/236281143-21ba3b83-33e5-47a2-9186-eee94e2c2c0f.png" width="200" height="200">
+
+In this case, a popup window is shown for each of the QRs on screen. Both popups might overlap, so one is shown on top of the other and the top one is removed when tapped outside of itself.
