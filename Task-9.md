@@ -10,7 +10,8 @@ Delivery logic is still pending, so changes in this regard have not been impleme
 ## Additional
 After analyzing the priority and feasibility of the features to be implemented, we have selected those that are of the highest priority with acceptable feasibility. 
 
-### QR Scan functionality implemented (Issue [#40](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/40)).
+### QR Scan functionality implemented (Issue [#40](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/40)) (Branch [feature/add_barcode_scanning](https://github.com/DiegoMartinezVillar/APM-DEAR/tree/feature/add_barcode_scanning)).
+
 
 The scanner can be tested with the following QR codes:
 
