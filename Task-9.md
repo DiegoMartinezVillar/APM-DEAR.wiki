@@ -25,7 +25,7 @@ In this case, a popup window is shown for each of the QRs on screen. Both popups
 
 ### CRUD Tracking (Issue [#43](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/43)) (Branch [feature/database_structure](https://github.com/DiegoMartinezVillar/APM-DEAR/tree/feature/database_structure)).
 
-We implemented a Room Database for the back-end storage of the app, creating tables for the packages, company and client. Some CRUD functionality was implemented for the package list viewing, like the list view of some preloaded packages.
+We implemented a Room Database for the back-end storage of the app, creating tables for the packages, company and client. Some CRUD functionality was implemented, like the list view of some preloaded packages.
 
 
 ### Courier auth implemented (Issue [#39](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/39)) (Branch [feature/courier_auth](https://github.com/DiegoMartinezVillar/APM-DEAR/tree/feature/courier_auth)).
