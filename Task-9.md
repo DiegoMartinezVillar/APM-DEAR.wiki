@@ -7,6 +7,8 @@ Delivery logic is still pending, so changes in this regard have not been impleme
 
 ## Storage
 
+TODO @mariaisblue
+
 ## Additional
 After analyzing the priority and feasibility of the features to be implemented, we have selected those that are of the highest priority with acceptable feasibility. 
 
