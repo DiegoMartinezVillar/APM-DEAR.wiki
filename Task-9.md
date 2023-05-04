@@ -27,4 +27,6 @@ In this case, a popup window is shown for each of the QRs on screen. Both popups
 The emails that can log in as Couriers have been restricted. To do this, we used the Room storage implementation and created a table that stores authorized emails for courier log in. In this way, a courier account will only be able to log in as a courier, not as a client.
 
 
+***
+
 The APK has also been updated to include these new features. It is available [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/master/app/build/outputs/apk/debug/app-debug.apk).
