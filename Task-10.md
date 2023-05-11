@@ -10,6 +10,6 @@ Particularly, elements such as the top app bar, side menu, navigation views, flo
 
 ![palette](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/7b550816-6d6e-4495-a74f-b9d2187ab68a)
 
-## Download from Google Play Store
+## Download from Google Play
 
 First of all, you must accept the invitation [link](https://play.google.com/apps/internaltest/4701297119906427713). Then, the app is available on Google Play [here](https://play.google.com/store/apps/details?id=ensemble.dear).
