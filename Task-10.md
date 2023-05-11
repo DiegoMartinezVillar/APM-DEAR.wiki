@@ -9,3 +9,7 @@ From the beginning, the project has been following the Material Design Guideline
 Particularly, elements such as the top app bar, side menu, navigation views, floating action buttons and card views have been implemented using elements from Material. However, we found that the colour scheme that was being used was not suitable. To fix this, we have used a [website](https://www.materialpalette.com/) to get a colour palette according to the Material Design guidelines. Specifically, the following combination has been generated:
 
 ![palette](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/7b550816-6d6e-4495-a74f-b9d2187ab68a)
+
+## Download from Google Play Store
+
+First of all, you must accept the invitation [link](https://play.google.com/apps/internaltest/4701297119906427713). Then, the app is available for install [here](https://play.google.com/store/apps/details?id=ensemble.dear).
