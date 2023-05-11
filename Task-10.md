@@ -12,4 +12,4 @@ Particularly, elements such as the top app bar, side menu, navigation views, flo
 
 ## Download from Google Play Store
 
-First of all, you must accept the invitation [link](https://play.google.com/apps/internaltest/4701297119906427713). Then, the app is available for install [here](https://play.google.com/store/apps/details?id=ensemble.dear).
+First of all, you must accept the invitation [link](https://play.google.com/apps/internaltest/4701297119906427713). Then, the app is available on Google Play [here](https://play.google.com/store/apps/details?id=ensemble.dear).
