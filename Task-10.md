@@ -6,4 +6,5 @@ It is expected that the clients will mainly use a phone vertically, since this i
 ## Usage of Material Design
 From the beginning, the project has been following the Material Design Guidelines in every possible aspect.
 
-Particularly, elements such as the top app bar, side menu, navigation views, floating action buttons and card views have been implemented using elements from Material.
+Particularly, elements such as the top app bar, side menu, navigation views, floating action buttons and card views have been implemented using elements from Material. However, we found that the colour scheme that was being used was no longer appropriate. To fix this, we have used a [website](https://www.materialpalette.com/) to get a colour palette according to the Material Design guidelines. Specifically, the following combination has been generated:
+![palette](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/7b550816-6d6e-4495-a74f-b9d2187ab68a)
