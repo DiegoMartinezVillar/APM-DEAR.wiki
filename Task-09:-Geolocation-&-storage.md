@@ -9,7 +9,7 @@ Delivery logic is still pending, so changes in this regard have not been impleme
 
 ## Storage
 
-TODO @mariaisblue
+A basic implementation of Room has been done which creates a minimally functional database. In particular, authorised distributors can be added and basic package handling can be carried out. More progress on this aspect will be made later.
 
 ## Additional
 After analyzing the priority and feasibility of the features to be implemented, we have selected those that are of the highest priority with acceptable feasibility. 
@@ -42,21 +42,17 @@ The APK has also been updated to include these new features. It is available [he
 # Final state
 
 ## Geolocation
-Geolocation functionality was previously implemented and commented in the previous task (Task 8).
 
-Quoting said task: `Currently, only the map in CourierTrackingDetailsMap has been implemented, since the corresponding client map (ClientTrackingDetailsMap) will be fairly similar to the courier one, so it was preferred focusing on developing only one class and then merge the changes into the missing map when the delivery logic is properly implemented.`
-
-Delivery logic is still pending, so changes in this regard have not been implemented yet.
+```diff
+Diego
+```
 
 ## Storage
 
-TODO @mariaisblue
-
-## Additional
-After analyzing the priority and feasibility of the features to be implemented, we have selected those that are of the highest priority with acceptable feasibility. 
-
+```diff
+María
+```
 ### QR Scan functionality implemented (Issue [#40](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/40)).
-
 
 The scanner can be tested with the following QR codes:
 
