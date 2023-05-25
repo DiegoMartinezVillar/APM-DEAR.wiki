@@ -112,6 +112,10 @@ Next trackings:
 
 Tracking details:
 
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/1e6ddcc1-fd8e-4506-b967-300801f85e18" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/48ad238e-72ca-426b-9b91-3d8437ba91bd" width="300" />
+</p>
 
 Tracking details map:
 
