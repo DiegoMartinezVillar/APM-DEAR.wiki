@@ -116,6 +116,11 @@ AR Scanner:
 
 Delivery confirmation:
 
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/f06fd775-087a-44d0-8dc9-ca1d5e908049" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/c8e1ad3f-2f11-4b01-bdee-a04afdfe440d" width="300" />
+</p>
+
 Side menu:
 
 <p float="left">
