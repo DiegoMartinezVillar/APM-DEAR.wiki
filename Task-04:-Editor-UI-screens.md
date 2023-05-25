@@ -119,6 +119,18 @@ Delivery confirmation:
 
 ## Common
 
+Log In:
+
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/6b6956c2-d27f-4e58-ade5-301dc05db38b" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/99be65ef-d75e-4770-b2d6-5b9c137dd729" width="300" />
+</p>
+
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/afcf537c-5e1c-4584-8858-fdfff1d629b5" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/3171924f-bb24-4307-be81-837017694e6c" width="300" />
+</p>
+
 Profile:
 
 <p float="left">
