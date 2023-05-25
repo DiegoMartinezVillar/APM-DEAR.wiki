@@ -37,3 +37,6 @@ The emails that can log in as Couriers have been restricted. To do this, we used
 ***
 
 The APK has also been updated to include these new features. It is available [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/master/app/build/outputs/apk/debug/app-debug.apk).
+
+***
+# Final state
