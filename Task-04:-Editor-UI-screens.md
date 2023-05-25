@@ -93,8 +93,6 @@ Add tracking:
 
 Side menu:
 
-
-
 <p float="left">
   <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/855bdd08-8b22-4b4a-907e-5680cbba6f1e" width="300" />
   <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/70d87083-566a-48df-b11c-eda493e98d81" width="300" />
@@ -118,6 +116,12 @@ AR Scanner:
 
 Delivery confirmation:
 
+Side menu:
+
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/020717ec-7b85-4650-989e-c7132af6ea83" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/b82dbee6-3bd1-4af9-b52c-c8abfb626b09" width="300" />
+</p>
 
 ## Common
 
