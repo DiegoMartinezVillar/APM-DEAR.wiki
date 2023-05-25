@@ -91,6 +91,11 @@ Tracking details map:
 
 Add tracking:
 
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/b039e72b-cc6c-4d6b-9b99-1c8d89640363" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/87e1f4fe-b7ca-42d7-8bf6-f06c806703d8" width="300" />
+</p>
+
 Side menu:
 
 <p float="left">
