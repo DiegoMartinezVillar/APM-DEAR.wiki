@@ -195,6 +195,8 @@
 
   Activity with the basic details of a package and a section with the receiver's contact details, similar to `CourierTrackingDetails`, with a map with the delivery route.
 
+  If the map's current location button is pressed, the route to the package is refreshed taking into account the new position of the courier.
+
   Upon clicking the `Confirm` button, the user is redirected to the `DeliveryConfirmation` activity.
 
 * **DeliveryConfirmation:**
