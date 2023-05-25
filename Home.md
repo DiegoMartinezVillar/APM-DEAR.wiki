@@ -1,5 +1,30 @@
 Welcome to the APM-DEAR wiki!
 
+# Tasks
+
+The tasks developed during the course are available in the following sections:
+
+[Task 01: Group info & functionalities](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-01:-Group-info-&-functionalities)
+
+[Task 02: Target, market study & comms a](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-02:-Target,-market-study-&-comms-architecture)
+
+[Task 03: Initial mockups](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-03:-Initial-mockups)
+
+[Task 04: Initial editor UI screens](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-04:-Initial-editor-UI-screens)
+
+[Task 05: Initial UI navigation](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-05:-Initial-UI-navigation)
+
+[Task 06: Components & fragments](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-06:-Components-&-fragments)
+
+[Task 07: Tablet mockups & fragment usage](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-07:-Tablet-mockups-&-fragment-usage)
+
+[Task 08: Background tasks](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-08:-Background-tasks)
+
+[Task 09: Geolocation & storage](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-09:-Geolocation-&-storage)
+
+[Task 10: Usability & UX](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-10:-Usability-&-UX)
+
+# Disclaimer
 Since there was not enough time to implement all desired features, a chart was devised to prioritize the most needed and feasible characteristics:
 
 <img src="https://user-images.githubusercontent.com/55492981/235181174-b5d4489e-3c45-4ef7-96bb-dae3adee85e7.png" width = "800" height ="600">
