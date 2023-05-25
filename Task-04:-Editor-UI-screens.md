@@ -79,8 +79,8 @@ Profile:
 # Final state
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/71774266/224156872-86aa2ae1-9275-4c3e-806e-b9869b5abd20.png" width="100" />
-  <img src="https://user-images.githubusercontent.com/71774266/224156872-86aa2ae1-9275-4c3e-806e-b9869b5abd20.png" width="100" />
+  <img src="https://user-images.githubusercontent.com/71774266/224156872-86aa2ae1-9275-4c3e-806e-b9869b5abd20.png" width="300" />
+  <img src="https://user-images.githubusercontent.com/71774266/224156872-86aa2ae1-9275-4c3e-806e-b9869b5abd20.png" width="300" />
 </p>
 
 </details>
