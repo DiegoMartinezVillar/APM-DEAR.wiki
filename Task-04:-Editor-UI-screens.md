@@ -98,6 +98,10 @@ Tracking details:
 
 Tracking details map:
 
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/88729058-f231-4b61-a6ea-0644f41fd78a" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/2daec080-470b-4b17-996d-1fe49fd451d5" width="300" />
+</p>
 
 Add tracking:
 
