@@ -78,10 +78,6 @@ Profile:
 
 # Final state
 
-<p float="left">
-  <img src="" width="300" />
-  <img src="" width="300" />
-</p>
 
 ## Client
 
@@ -125,5 +121,9 @@ Delivery confirmation:
 
 Profile:
 
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/58925333-a596-4ff6-ad39-ec6d2a2664ca" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/a9fff728-556f-41ac-9554-d88ccfc4b561" width="300" />
+</p>
 
 </details>
