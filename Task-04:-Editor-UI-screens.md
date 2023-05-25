@@ -80,18 +80,20 @@ Profile:
 
 ## Client
 
+
+
 Current trackings:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/dfdad360-da87-4fcb-8b28-625dc1951a35" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/e84f0dec-35f3-4328-b9aa-2f6aaa1ad0ec" width="300" />
+  <img src="" width="300" />
+  <img src="" width="300" />
 </p>
 
 Tracking details:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/accdc245-a4c0-4b32-a602-13213aba4d19" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/6f64ab42-90d1-4745-b05b-aad26c75e7ee" width="300" />
+  <img src="" width="300" />
+  <img src="" width="300" />
 </p>
 
 Tracking details map:
@@ -126,12 +128,16 @@ Next trackings:
 Tracking details:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/1e6ddcc1-fd8e-4506-b967-300801f85e18" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/48ad238e-72ca-426b-9b91-3d8437ba91bd" width="300" />
+  <img src="" width="300" />
+  <img src="" width="300" />
 </p>
 
 Tracking details map:
 
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/ca09ff8c-0f14-404d-b69b-f4311ab8fe01" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/ab4be332-f0f0-408e-a3aa-7fafb04f135a" width="300" />
+</p>
 
 AR Scanner:
 
