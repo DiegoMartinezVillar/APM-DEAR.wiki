@@ -78,11 +78,7 @@ Profile:
 
 # Final state
 
-
 ## Client
-
-Log In:
-
 
 Current trackings:
 
@@ -95,11 +91,17 @@ Tracking details map:
 
 Add tracking:
 
+Side menu:
+
+
+
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/855bdd08-8b22-4b4a-907e-5680cbba6f1e" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/70d87083-566a-48df-b11c-eda493e98d81" width="300" />
+</p>
+
 
 ## Courier
-
-
-Log In:
 
 
 Next trackings:
