@@ -3,7 +3,7 @@
 
 # Initial state
 
-### Client
+## Client
 
 Log In:
 
@@ -29,7 +29,7 @@ Add tracking:
 
 ![add_tracking](https://user-images.githubusercontent.com/71774266/224149361-5cd76c0b-a95a-4f4f-9924-4c6d347789db.png)
 
-### Courier
+## Courier
 
 Log In:
 
@@ -59,7 +59,7 @@ Delivery confirmation:
 
 ![courier_delivery_confirmation](https://user-images.githubusercontent.com/71774266/224155797-716c8702-cd93-4310-aa22-5b97aac99f7b.png)
 
-### Common
+## Common
 
 Chat:
 
@@ -79,8 +79,61 @@ Profile:
 # Final state
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/71774266/224156872-86aa2ae1-9275-4c3e-806e-b9869b5abd20.png" width="300" />
-  <img src="https://user-images.githubusercontent.com/71774266/224156872-86aa2ae1-9275-4c3e-806e-b9869b5abd20.png" width="300" />
+  <img src="" width="300" />
+  <img src="" width="300" />
 </p>
+
+## Client
+
+Log In:
+
+
+
+Sign Up:
+
+
+
+Current trackings:
+
+
+
+Tracking details:
+
+
+
+Tracking details map:
+
+
+
+Add tracking:
+
+
+
+## Courier
+
+Log In:
+
+
+
+Next trackings:
+
+
+
+Tracking details:
+
+
+Tracking details map:
+
+
+AR Scanner:
+
+
+Delivery confirmation:
+
+
+## Common
+
+Profile:
+
 
 </details>
