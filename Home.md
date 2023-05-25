@@ -29,7 +29,7 @@ Important information about the app has been updated to match its current state.
 
 Since there was not enough time to implement all desired features, a chart was devised to prioritize the most needed and feasible characteristics:
 
-<img src="https://user-images.githubusercontent.com/55492981/235181174-b5d4489e-3c45-4ef7-96bb-dae3adee85e7.png" width = "400" height ="300">
+<img src="https://user-images.githubusercontent.com/55492981/235181174-b5d4489e-3c45-4ef7-96bb-dae3adee85e7.png" width = "534" height ="400">
 
 From this chart, all functionalities in purple were deemed as important and were prioritized. All of them were finally implemented, except for *Sort deliveries*, which was partially implemented to only show the current day deliveries.
 
