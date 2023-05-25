@@ -91,8 +91,8 @@ Current trackings:
 Tracking details:
 
 <p float="left">
-  <img src="" width="300" />
-  <img src="" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/205478d2-5156-4df7-a042-c07d57efe671" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/bbc43baf-b80a-4988-809d-ff9db8411e69" width="300" />
 </p>
 
 Tracking details map:
