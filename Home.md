@@ -29,3 +29,4 @@ Since there was not enough time to implement all desired features, a chart was d
 
 <img src="https://user-images.githubusercontent.com/55492981/235181174-b5d4489e-3c45-4ef7-96bb-dae3adee85e7.png" width = "800" height ="600">
 
+Important information about the app has been updated to match its current state. However, the original tasks have been kept as is for historical purposes. This way, the changes between their previous and final implementations can be checked.
