@@ -104,6 +104,11 @@ Side menu:
 
 Next trackings:
 
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/b60ab62b-fc3a-4cce-bde8-b6c8ae07efb4" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/b7380bca-097b-49c7-b046-6f60b1341a02" width="300" />
+</p>
+
 
 Tracking details:
 
