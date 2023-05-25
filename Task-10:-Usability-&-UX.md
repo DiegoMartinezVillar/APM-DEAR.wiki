@@ -42,8 +42,9 @@ First of all, you must accept the invitation [link](https://play.google.com/apps
 
 ## Functionality added
 
-<span style="background-color: #FFFF00">Marked text</span>
-
+```diff
+- María completar aquí que se fixo finalmente
+```
 CRUD implementation for trackings was continued, now letting users add and delete trackings for some preloaded packages (this data is external to deAR), saving the trackings in Room Database. The user has to search for a valid tracking number and then add an alias and additional comments for the courier to create a tracking that will now appear in the client's main page.
 
 ## New APK
