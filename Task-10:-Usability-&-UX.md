@@ -28,7 +28,7 @@ The APK has also been updated to include these new features. It is available [he
 
 ***
 
-<details close>
+</details>
 
 <details open>
     <summary>Final state</summary>
@@ -53,4 +53,4 @@ First of all, you must accept the invitation [link](https://play.google.com/apps
 
 The APK has also been updated to include these new features. It is available [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/ffce818f72deb1ec5b27e54cca3190a973b8c3fb/app/build/outputs/apk/debug/app-debug.apk).
 
-<details close>
+</details>
