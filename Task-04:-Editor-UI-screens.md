@@ -113,6 +113,10 @@ Tracking details map:
 
 AR Scanner:
 
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/04a2b808-e0d9-43db-bb0e-9758888a39b0" width="300" />
+</p>
+
 
 Delivery confirmation:
 
