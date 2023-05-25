@@ -133,4 +133,99 @@
 
 # Final state
 
+## Division into components (and relationships)
+
+* **AddTracking:**
+  
+  Activity with an input field to fetch an existing package delivery, which can be customized with an alias, and a button that adds said delivery to the client current trackings.
+
+  After adding the package, the user is returned to the `CurrentTrackings` activity.
+
+* **ARScanner:**
+
+  Activity that shows the user's back camera and allows the user to scan multiple package QR codes and show its info.There's a `camera` button that, if clicked, shows the QRs information on screen.
+
+* **ClientLogIn:**
+  
+  Activity for client and courier log in via Google OAuth. In case there is a problem with the credentials, an appropriate error message will be given.
+
+  By clicking the `Log In With Google` or the `Are you an authorized courier?` button, a view for logging in with this type of account is opened.
+  Both client and courier use Google's OAuth, but a normal client cannot log in as a courier and neither can a courier log in as a client.
+
+  Considering the authorization was correct, two flows are considered:
+
+  (1) Logging in as a client, the user is redirected to the `CurrentTrackings` activity.
+  (2) Logging in as a courier, the user is redirected to the `PendingShipments` activity.
+
+* **CurrentTrackings:**
+
+  Activity with a list of the user's monitored trackings, each of them with its details and an `x` (delete) button. Additionally, there's a `+` (add) button.
+
+  If the `+` button is clicked, the user is redirected to the `AddTracking` activity.
+
+  If the `x` button of one tracking is clicked, a modal dialog window is shown, giving the user the option to confirm the deletion of the tracking or cancel it.
+
+  If the activity's card is clicked, the user is redirected to the `ClientTrackingDetails` corresponding activity.
+
+* **ClientTrackingDetails:**
+  
+  Activity with the details of a package with its basic information, the delivery status, scheduled arrival date, a button to view the package's location on a map and a section with the courier's contact details, which enables you to call him upon clicking on its phone number.
+
+  If the package state is in delivery, upon clicking on the `Locate` button, the user is redirected to the `ClientTrackingDetailsMap` activity.
+
+* **ClientTrackingDetailsMap:**
+
+  Activity with the basic details of a package and a section with the courier's contact details, similar to `ClientTrackingDetails`, with a map with the package's live location.
+
+* **PendingShipments:**
+
+  Activity with a list of the courier's next deliveries, grouped by route, with a `Scan` button.
+
+  If the activity's tracking code is clicked, the user is redirected to the `CourierTrackingDetails` corresponding activity.
+
+  If the `Scan` button is clicked, the user is redirected to the `ARScanner` activity.
+
+* **CourierTrackingDetails:**
+
+  Activity with the details of a delivery with its basic information such as the address, the receiver's name, phone number... It also includes a button to view the delivery route on a map and a section with the receiver's contact details, which enables you to call him upon clicking on its phone number.
+
+  Upon clicking the `Confirm` button, the user is redirected to the `DeliveryConfirmation` activity.
+
+* **CourierTrackingDetailsMap:**
+
+  Activity with the basic details of a package and a section with the receiver's contact details, similar to `CourierTrackingDetails`, with a map with the delivery route.
+
+  Upon clicking the `Confirm` button, the user is redirected to the `DeliveryConfirmation` activity.
+
+* **DeliveryConfirmation:**
+
+  Activity in which the delivery confirmation is done using the receiver's signature.
+
+  Upon clicking the `Clear` button, any content inside the signature's container will be removed.
+
+  Upon clicking the `Confirm` button, the user is redirected to the `PendingShipments` activity.
+
+* **Profile:**
+
+  The `Profile` activity is accessible from the side menu. It displays information about the user in the form of name, email and past trackings history. From each of the history entries, the `ClientTrackingDetails` activity can be accessed.
+
+## Division into fragments
+
+### Client
+* **Current Trackings:** the entire screen uses a fragment container to insert the trackings in.
+* **Tracking Details:** no fragment required.
+* **Tracking Details Map:** the central part of the screen is a fragment to use the map.
+* **Add Tracking:** no fragment required.
+
+### Courier
+* **Pending Shipments:** the entire screen uses a fragment container to insert the deliveries in.
+* **Tracking Details:** no fragment required.
+* **Tracking Details Map:** the central part of the screen is a fragment to use the map.
+* **AR Scanner:** no fragment required.
+* **Delivery Confirmation:** no fragment required.
+
+### Common
+* **Log In:** no fragment required.
+* **Profile:** the screen has a fragment with the customer/courier's tracking/shipment history.
+* **Side Menu:** no fragment required.
 </details>
