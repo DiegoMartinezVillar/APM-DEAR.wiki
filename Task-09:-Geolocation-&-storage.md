@@ -51,10 +51,10 @@ The APK has also been updated to include these new features. It is available [he
 # Final state
 
 ## Geolocation
+Geolocation functionality was implemented as implied in the previous task (Task 8).
 
-```diff
-Diego
-```
+In ClientTrackingDetailsMap, the selected package is displayed and a route from the courier to the destination is drawn.
+In CourierTrackingDetailsMap, all delivery packages are displayed and a route from the current location to the delivery destination is drawn.
 
 ## Storage
 
