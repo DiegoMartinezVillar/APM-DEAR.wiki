@@ -1,4 +1,5 @@
-# Initial state
+<details open>
+    <summary>Initial state</summary>
 
 ## Group info
 * __Name__: Ensemble
@@ -40,8 +41,13 @@
     * Design cohesive appearance, including color palette, icons, charts, images... -> All
     * Optimize UX -> All
     * Chat with courier -> TBD
+</details>
 
-# Final state
+---
+
+<details open>
+    <summary>Final state</summary>
+
 ## Group info
 * __Name__: Ensemble
 * __Members__: [Eliseo Bao (CEO, CXO)](mailto:eliseo.bao@udc.es), [Diego Martínez (CTO)](mailto:diego.martinez.villar@udc.es), [María López (CDO, COO)](mailto:maria.lgarcia@udc.es)
@@ -80,3 +86,4 @@
     * Design cohesive appearance, icons, charts, images... -> All
     * Design and apply color palette -> Eliseo
     * Optimize UX -> Eliseo, Diego
+</details>
