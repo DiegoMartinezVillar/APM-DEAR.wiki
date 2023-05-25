@@ -84,8 +84,8 @@ Profile:
 Current trackings:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/6b29e102-4fed-4a89-a44c-31fe7e31f582" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/6c27c99d-0130-4bfb-8069-65afc4d115c0" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/a92e265d-bed6-4919-b8fc-44b56b8eed73" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/c66c5084-5947-4bff-9b88-51be36e17595" width="300" />
 </p>
 
 Tracking details:
