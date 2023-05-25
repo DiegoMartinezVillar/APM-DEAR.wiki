@@ -1,6 +1,7 @@
 <details open>
     <summary>Initial state</summary>
 
+# Initial state
 ## Group info
 * __Name__: Ensemble
 * __Members__: [Eliseo Bao (CEO)](mailto:eliseo.bao@udc.es), [Diego Martínez (CTO)](mailto:diego.martinez.villar@udc.es), [María López (CDO, COO)](mailto:maria.lgarcia@udc.es)
@@ -48,6 +49,7 @@
 <details open>
     <summary>Final state</summary>
 
+# Final state
 ## Group info
 * __Name__: Ensemble
 * __Members__: [Eliseo Bao (CEO, CXO)](mailto:eliseo.bao@udc.es), [Diego Martínez (CTO)](mailto:diego.martinez.villar@udc.es), [María López (CDO, COO)](mailto:maria.lgarcia@udc.es)
