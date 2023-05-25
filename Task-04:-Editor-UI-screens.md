@@ -132,8 +132,8 @@ Next trackings:
 Tracking details:
 
 <p float="left">
-  <img src="" width="300" />
-  <img src="" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/d33ebf0f-3360-4f2b-af7c-1750f4e27f0c" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/41b06784-30fc-4786-9688-d08291bd8a26" width="300" />
 </p>
 
 Tracking details map:
