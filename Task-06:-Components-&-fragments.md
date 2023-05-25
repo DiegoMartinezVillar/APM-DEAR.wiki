@@ -1,4 +1,4 @@
-# Division into components (and relationships)
+## Division into components (and relationships)
 
 * **AddTracking:**
   
@@ -94,9 +94,9 @@
 
   The `Profile` activity is accessible from the side menu. It displays information about the user in the form of name, email and past trackings history. From each of the history entries, the `ClientTrackingDetails` activity can be accessed.
 
-# Division into fragments
+## Division into fragments
 
-## Client
+### Client
 
 * **Log In:** no fragment required.
 * **Sign Up:** no fragment required.
@@ -105,7 +105,7 @@
 * **Tracking Details Map:** the central part of the screen is a fragment with a map that changes its state showing the real time location of the shipment.
 * **Add Tracking:** no fragment required.
 
-## Courier
+### Courier
 * **Log In:** no fragment required.
 * **Pending Shipments:** the entire screen is a single fragment containing several items which are fragments as well.
 * **Tracking Details:** the central part of the screen is a fragment that changes its state as the real shipment does.
@@ -114,10 +114,15 @@
 * **AR Scanner:** no fragment required.
 * **Delivery Confirmation:** the central part of the screen, where the client has to sign, is a fragment.
 
-## Common
+### Common
 * **Profile:** the screen has a fragment with the customer's shipment history.
 * **Chat:** no fragment required.
 * **Side Menu:** no fragment required.
 
+</details>
+
 ***
+
 # Final state
+
+</details>
