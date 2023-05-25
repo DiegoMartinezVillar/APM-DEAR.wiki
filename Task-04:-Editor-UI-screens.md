@@ -88,35 +88,25 @@ Profile:
 Log In:
 
 
-
-Sign Up:
-
-
-
 Current trackings:
-
 
 
 Tracking details:
 
 
-
 Tracking details map:
-
 
 
 Add tracking:
 
 
-
 ## Courier
+
 
 Log In:
 
 
-
 Next trackings:
-
 
 
 Tracking details:
