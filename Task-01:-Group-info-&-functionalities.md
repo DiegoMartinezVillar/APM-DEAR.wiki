@@ -2,7 +2,7 @@
 
 ## Group info
 * __Name__: Ensemble
-* __Members__: [Eliseo Bao (CEO, CXO)](mailto:eliseo.bao@udc.es), [Diego Martínez (CTO)](mailto:diego.martinez.villar@udc.es), [María López (CDO, COO)](mailto:maria.lgarcia@udc.es)
+* __Members__: [Eliseo Bao (CEO)](mailto:eliseo.bao@udc.es), [Diego Martínez (CTO)](mailto:diego.martinez.villar@udc.es), [María López (CDO, COO)](mailto:maria.lgarcia@udc.es)
 ## App info
 * __App idea__: The basic idea of the application is to create a real-time tracking service that incorporates augmented reality. It is expected to be used by both delivery personnel and individuals who are expecting a package. A delivery person could use it to scan all the packages that she needs to deliver, so the application would allow her to view augmented reality data about the packages, as well as the optimal route for delivery. Another person who is waiting for the package could see the real-time location of her package on the map.
 
@@ -42,6 +42,41 @@
     * Chat with courier -> TBD
 
 # Final state
-
 ## Group info
+* __Name__: Ensemble
+* __Members__: [Eliseo Bao (CEO, CXO)](mailto:eliseo.bao@udc.es), [Diego Martínez (CTO)](mailto:diego.martinez.villar@udc.es), [María López (CDO, COO)](mailto:maria.lgarcia@udc.es)
 ## App info
+* __App idea__: The basic idea of the application is to create a real-time tracking service that incorporates augmented reality. It is expected to be used by both delivery personnel and individuals who are expecting a package. A delivery person could use it to scan all the packages that she needs to deliver, so the application would allow her to view augmented reality data about the packages, as well as the optimal route for delivery. Another person who is waiting for the package could see the real-time location of her package on the map.
+
+* __Functionalities__:
+
+    _Courier_
+    * Scan QR code to view package details
+    * Check package delivery information
+    * Check route for package delivery
+    * Confirm a package delivery
+
+    _Client_
+    * Add delivery packages to track their details and route
+    * Remove packages from current tracking
+    * View real-time location of one or multiple packages\
+![example_1](https://user-images.githubusercontent.com/55492981/220965853-507348ff-ff91-448e-b8da-0bb95b20c38a.gif)
+
+    _Common_
+    * Log in with Google authentication
+    * Check past trackings/deliveries on user profile
+    * Enable moving to phone call app to contact the client/courier
+    * Log out
+
+* __Critical & non-critical tasks__:
+
+    _Critical_
+    * Map visualization -> Diego
+    * Plan delivery route -> Diego
+    * Display of package location -> Diego
+    * Database with package information -> María
+
+    _Non-critical_
+    * Design cohesive appearance, icons, charts, images... -> All
+    * Design and apply color palette -> Eliseo
+    * Optimize UX -> Eliseo, Diego
