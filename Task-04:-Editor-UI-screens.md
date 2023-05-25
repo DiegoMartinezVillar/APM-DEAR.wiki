@@ -81,12 +81,11 @@ Profile:
 ## Client
 
 
-
 Current trackings:
 
 <p float="left">
-  <img src="" width="300" />
-  <img src="" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/151dee12-3cb2-4e25-9746-8b858063b5f6" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/850cbef0-4ecb-4cdc-b283-ed38948003a2" width="300" />
 </p>
 
 Tracking details:
