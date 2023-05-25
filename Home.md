@@ -25,7 +25,7 @@ The tasks developed during the course are available in the following sections:
 - [Task 10: Usability & UX](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-10:-Usability-&-UX)
 
 # Disclaimer
-Important information about the app has been updated to match its current state. However, the original tasks have been kept as is for historical purposes. This way, the changes between their previous and final implementations can be checked.
+Important information about the app has been updated to match its current state. However, the original tasks have been kept on a *Initial state* section for historical purposes. On the other hand, the updated information is available on the *Final state* section. This way, the changes between their previous and final implementations can be checked.
 
 Since there was not enough time to implement all desired features, a chart was devised to prioritize the most needed and feasible characteristics:
 
