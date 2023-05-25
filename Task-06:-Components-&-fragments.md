@@ -1,3 +1,8 @@
+<details open>
+    <summary>Initial state</summary>
+
+# Initial state
+
 ## Division into components (and relationships)
 
 * **AddTracking:**
@@ -122,6 +127,9 @@
 </details>
 
 ***
+
+<details open>
+    <summary>Final state</summary>
 
 # Final state
 
