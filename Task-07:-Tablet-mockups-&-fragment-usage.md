@@ -8,3 +8,6 @@
 
 
 New APK is [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/master/app/build/outputs/apk/debug/app-debug.apk).
+
+***
+# Final state
