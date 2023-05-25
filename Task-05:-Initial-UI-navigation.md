@@ -1,4 +1,4 @@
-<details open>
+<details>
     <summary>Initial state</summary>
 
 The UI navigation was implemented entirely except for the link to the profile, which will be made available when a proper side menu is implemented.
