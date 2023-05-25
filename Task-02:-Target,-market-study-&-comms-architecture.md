@@ -1,3 +1,7 @@
+<details open>
+    <summary>Initial state</summary>
+
+# Initial state
 ## Target
 The target client for this application will be composed of __individuals from ages mainly ranging from 16 to 50 years__, with __no clear distinction of gender or race__. However, it is expected that the __socio-economic status will be around middle and upper income__, since lower rents are not common purchasers in this application domain.
 
@@ -79,5 +83,13 @@ In addition to interfacing with various APIs for social media and data sources, 
 
 * **Gmail**: The integration with Gmail is used to manage email communications between the system and clients, such as sending order confirmations, delivery notifications, and support messages.
 
-***
+</details>
+
+---
+
+<details open>
+    <summary>Final state</summary>
+
 # Final state
+
+</details>
