@@ -1,3 +1,5 @@
+# Initial state
+
 ## Geolocation
 Geolocation functionality was previously implemented and commented in the previous task (Task 8).
 
