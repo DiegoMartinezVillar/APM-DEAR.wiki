@@ -1,3 +1,6 @@
+<details open>
+    <summary>Initial state</summary>
+
 # Initial state
 
 ## Geolocation
@@ -38,7 +41,13 @@ The emails that can log in as Couriers have been restricted. To do this, we used
 
 The APK has also been updated to include these new features. It is available [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/54c26a95138f1964b0d62c266d4f73d5ec669ea4/app/build/outputs/apk/debug/app-debug.apk).
 
+</details>
+
 ***
+
+<details open>
+    <summary>Initial state</summary>
+
 # Final state
 
 ## Geolocation
@@ -74,3 +83,5 @@ The emails that can log in as Couriers have been restricted. To do this, we used
 ## New APK
 
 The APK has also been updated to include these new features. It is available [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/54c26a95138f1964b0d62c266d4f73d5ec669ea4/app/build/outputs/apk/debug/app-debug.apk).
+
+</details>
