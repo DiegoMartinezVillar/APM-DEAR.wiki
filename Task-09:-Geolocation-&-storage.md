@@ -1,4 +1,4 @@
-<details open>
+<details>
     <summary>Initial state</summary>
 
 # Initial state
