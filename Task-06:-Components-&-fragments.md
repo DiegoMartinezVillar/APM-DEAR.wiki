@@ -155,6 +155,7 @@
   Considering the authorization was correct, two flows are considered:
 
   (1) Logging in as a client, the user is redirected to the `CurrentTrackings` activity.
+
   (2) Logging in as a courier, the user is redirected to the `PendingShipments` activity.
 
 * **CurrentTrackings:**
