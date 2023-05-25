@@ -21,3 +21,7 @@ CRUD implementation for trackings was continued, now letting users add and delet
 ***
 
 The APK has also been updated to include these new features. It is available [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/master/app/build/outputs/apk/debug/app-debug.apk).
+
+
+***
+# Final state
