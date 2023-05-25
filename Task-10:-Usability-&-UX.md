@@ -1,3 +1,6 @@
+<details open>
+    <summary>Initial state</summary>
+
 # Initial state
 
 ## Expected user's device holding position
@@ -24,6 +27,9 @@ The APK has also been updated to include these new features. It is available [he
 
 
 ***
+
+<details open>
+    <summary>Final state</summary>
 # Final state
 
 ## Expected user's device holding position
