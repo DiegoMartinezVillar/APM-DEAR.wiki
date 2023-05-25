@@ -118,3 +118,6 @@
 * **Profile:** the screen has a fragment with the customer's shipment history.
 * **Chat:** no fragment required.
 * **Side Menu:** no fragment required.
+
+***
+# Final state
