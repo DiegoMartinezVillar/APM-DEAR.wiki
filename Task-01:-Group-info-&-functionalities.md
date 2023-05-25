@@ -1,5 +1,3 @@
-# Final state
-
 # Initial state
 
 ## Group info
@@ -42,3 +40,8 @@
     * Design cohesive appearance, including color palette, icons, charts, images... -> All
     * Optimize UX -> All
     * Chat with courier -> TBD
+
+# Final state
+
+## Group info
+## App info
