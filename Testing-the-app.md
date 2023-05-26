@@ -24,13 +24,5 @@ For this feature, the app has available the following packages:
 | 999999999 | In delivery  | SEUR |
 | 121212121 | In delivery | SEUR |
 | 123456789 | In delivery  | Aliexpress |
-
-
-
-
-
-
-
-| 888888888 | In delivery | Amazon  |
            
                   
