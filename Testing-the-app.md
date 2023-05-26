@@ -6,6 +6,7 @@ To install the app, you can either:
 - Download the latest version on [Google Play](https://play.google.com/store/apps/details?id=ensemble.dear) after accepting the internal test program [invitation](https://play.google.com/apps/internaltest/4701297119906427713).
 
 # Testing features
+All functionalities were mainly tested with a Pixel 5 (API level 33) and also checked with an API level 27.
 To test some of the features, you may need the following information:
 
 ## Packages
@@ -65,6 +66,7 @@ The application has been internationalised. In particular, English and Spanish l
 There are certain aspects of the app that are implemented in a specific way on purpose:
 
 ## Common
+- The available API levels range from Android 8.1 (API level 27) to Android Tiramisu (API level 33), since it was originally intended to use ARCore functionalities, and such functionalities need at least API level 27 to work with an android emulator.
 - Despite both client and courier using the Google log in functionality, you cannot access the courier's side without a normal account and you cannot access the client's side with a courier's account.
 - When using dark mode, some companies' logos, (i.e., Amazon) may not be seen properly because the logo has black and the background is also black, so it blends into it.
 
