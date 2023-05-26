@@ -78,4 +78,12 @@ We implemented a Room Database for the back-end storage of the app, creating tab
 * Save confirmation signature in database, changing the state of the package to "DELIVERED".
 
 
+The signature is saved in the database in a Hexadecimal String like in the screenshot below, showing the Room Database in the _App Inspection_ option.
+
+![Signature saved in Room database](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55807153/16d7e904-b31f-45f3-99ca-0c25ed7073e6)
+
+The signature is stored but not used anymore in the app, though it can be transformed back into the original signature taking the string, converting it to Base64 and converting its output to an image. For example, [this website](https://cryptii.com/pipes/base64-to-hex) allows an input of hex string, outputting it in Base64, and [this other website](https://codebeautify.org/base64-to-image-converter) displays the original image.
+
+
+
 </details>
