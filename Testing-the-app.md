@@ -8,8 +8,11 @@ To install the app, you can either:
 # Test features
 To test some of the features, you may need the following information:
 
-## Add tracking
-For this feature, the app has available the following packages:
+## Client
+
+### Add tracking
+---
+For this feature, the app has available the following packages to add as a tracking
 
 |  Tracking code | State | Shipper |
 |----------------|-------|---------|
