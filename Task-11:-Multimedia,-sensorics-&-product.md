@@ -22,7 +22,7 @@ Also, according to the following slide, the __camera__ and __microphone__ could 
 # Business Model (Lean Canvas)
 
 <p align="center">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/009c36a6-767e-48f0-b12e-f90062066327" width="800" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/eb4155e5-76f0-4924-8b2b-8aad44ca9876" width="800" />
 </p>
 
 # APK and Google Play 
