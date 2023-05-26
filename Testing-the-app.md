@@ -29,6 +29,7 @@ The app has available the following packages:
 These packages can be checked from the client side adding them as trackings using the tracking code.
 A courier will automatically be able to see the packages with state "in delivery" for the current day.
 
+
 ## Google Maps
 Using the app from the generated APK or from the Play Store enables you to use Google Maps it without further actions. However, if the code is downloaded, you might need to manually put the Maps API key into your local.properties file. This API key will only be sent to the professor's email, so it is not used maliciously.
 
@@ -40,13 +41,17 @@ Using the current location button in a courier's map will also update the route 
 There are certain aspects of the app that are implemented in a specific way on purpose:
 
 ## Common
+- Despite both client and courier using the Google log in functionality, you cannot access the courier's side without a normal account and you cannot access the client's side with a courier's account.
 
 ## Client
-- 
+- In tracking details map, the courier's location is hardcoded, since obtaining real time location from another device was deemed as not currently possible. Normally, the courier's location would be updated periodically instead of a static marker.
+- In tracking details, the courier's name and phone are hardcoded. This could be changed in a future, adding said information to the Room database, but it was not deemed as a priority.
+- When adding tracking, the additional instructions field has no actual use, but it was kept because the screen would look too "empty" with only tracking code and alias for the package.
 
 ## Courier
+- To use the courier functionality, you have to use the following account: ensemble.dear.app@gmail.com, whose password will be sent to the professor's email.
 - When a package confirmation is done, the package is no longer on the pending shipments activity, since its state has changed to delivered. However, to be able to test the app correctly, when the app is stopped and run again all packages will reset to their original state, so a previously confirmed package would be in delivery again.
 - All packages were created with the "LocalDate.now()" method from "Europe/Madrid"'s timezone, so they could be checked from the courier's pending shipment activity independently of the day they are accessed. Normally, the date would be different depending on the delivery estimation date.
 - In delivery details, the receiver's name and phone number are hardcoded. This could be changed in a future, adding said information to the Room database, but it was not deemed as a priority.
 - The map route to the package's destination could be updated with a coroutine every "n" seconds, but this was not implemented to avoid spending all the free credit for the Directions API.
-- Scanning packages does not do anything else but display the info the QR code contains. For unknown reasons, there are unusual moments when scanning a really big QR may be unsuccessful, so it is recommended to try again with a farther point of view, in case such thing happens.
+- Scanning packages does not do anything else but display the info the QR code contains. For unknown reasons, there are unusual moments when scanning a QR from up close may be unsuccessful, so it is recommended to try again with a farther point of view, in case such thing happens.
