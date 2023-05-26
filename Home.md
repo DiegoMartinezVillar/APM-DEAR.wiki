@@ -30,6 +30,7 @@ The tasks developed during the course are available in the following sections:
 Important information about the app has been updated to match its current state. However, the original tasks have been kept on a *Initial state* section for historical purposes. On the other hand, the updated information is available on the *Final state* section. This way, the changes between their previous and final implementations can be checked.
 
 Some tasks, such as *Task 03: Initial mockups*, only have one state, meaning that no changes were made for those tasks.
+
 Tasks may reference an uploaded apk. Note that such apk's version may not be the final released one, but the corresponding task's state when said section was written. For the last apk version, refer to [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/master/app/build/outputs/apk/debug/app-debug.apk)
 
 Since there was not enough time to implement all desired features, a chart was devised to prioritize the most needed and feasible characteristics:
