@@ -78,14 +78,27 @@ Profile:
 
 # Final state
 
-## Client
+## Common
 
+Log In:
+
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/6b6956c2-d27f-4e58-ade5-301dc05db38b" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/99be65ef-d75e-4770-b2d6-5b9c137dd729" width="300" />
+</p>
+
+<p float="left">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/afcf537c-5e1c-4584-8858-fdfff1d629b5" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/3171924f-bb24-4307-be81-837017694e6c" width="300" />
+</p>
+
+## Client
 
 Current trackings:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/8ef61bf6-3e47-419b-ab6f-908176fac489" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/18069c11-491b-44f3-9cab-17a6deb5f02b" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/2af748ce-ec56-4a16-b842-9eb2d7585587" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/b5326040-d9c3-4662-a95d-1d1266eb6f76" width="300" />
 </p>
 
 Add tracking:
@@ -98,15 +111,17 @@ Add tracking:
 Tracking details:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/427f363f-adc8-423a-8518-4d5b6bf92ae0" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/358a6882-b713-4af7-bc37-af0f1a8dc6a2" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/a905e052-23a0-4fd4-9ca6-c7fa40b5c549" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/d83bb937-95b3-49ff-88a5-73e7c7de9fbb" width="300" />
 </p>
 
 Tracking details map:
+![MicrosoftTeams-image (20)]()
+![MicrosoftTeams-image (19)]()
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/89d877a4-466a-4844-bd1b-4bff2c26a82b" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/6d578acf-6265-4596-8dab-b6e1e98d84a1" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/696d0978-0e10-4b40-bdd8-4c1caf451c33" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/c0dcb099-fc44-4193-888e-39aa5b47bba1" width="300" />
 </p>
 
 Side menu:
@@ -129,25 +144,23 @@ Profile:
 Pending shipments:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/67aefacc-9190-48cd-aff3-d8e82ebc0cc5" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/c4b80712-a3fc-466e-ac1e-a24a342c3928" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/77a8c43e-8fe2-4e87-938e-d5b8c4402c90" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/c81683c3-a349-47b0-8a6d-50224c4fe264" width="300" />
 </p>
 
 
 Shipment details:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/e19641eb-ad9c-4f2f-be62-7362de206b82" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/079d423b-7aea-4abd-9d7b-bf9ac2c8ad56" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/90d250bc-aa0c-424a-8d5c-9b86b317fdf1" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/292caa8b-004a-4598-a7ab-c935a3bafb62" width="300" />
 </p>
 
 Shipment details map:
-![8366c176-34fb-47bf-8ffd-45ab438915c1]()
-![61f0a019-cf14-4ca4-b3f2-60e36544f4af]()
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/89601f4b-0cde-4a4b-a3d6-ba96264dd956" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/fa136cee-0664-48ac-93c5-696ff48eab9b" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/c542492b-fc93-421f-8fcc-6a2a9e02bb5d" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/2473dc86-9898-4dd8-9007-762767f860b3" width="300" />
 </p>
 
 AR Scanner:
@@ -160,36 +173,22 @@ AR Scanner:
 Delivery confirmation:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/c01701ec-9e39-4a8b-b6eb-a0680e1bb50b" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/c1dd3a78-8b02-4172-97a3-446f65b5a62e" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/e514d3e0-236c-42e5-b0ee-ec274a2d79ba" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/d4ae9379-553c-49e6-9d30-d7d0c5559a6b" width="300" />
 </p>
 
 Side menu:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/ebda78f4-29ba-4bd6-a091-d7475bd61ee0" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/63ade430-d25f-4ef2-9807-541e9fd34cbd" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/7f534220-bf81-46cb-aade-38ebbacadb27" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/4f737cf9-1163-431e-93eb-6972f7e3b542" width="300" />
 </p>
 
 Profile:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/b1614e10-97d9-4446-8a7c-b042e92640da" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/c8b1658c-3e40-48fa-96f3-686251734f54" width="300" />
-</p>
-
-## Common
-
-Log In:
-
-<p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/6b6956c2-d27f-4e58-ade5-301dc05db38b" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/99be65ef-d75e-4770-b2d6-5b9c137dd729" width="300" />
-</p>
-
-<p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/afcf537c-5e1c-4584-8858-fdfff1d629b5" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/3171924f-bb24-4307-be81-837017694e6c" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/0f075c1f-ba58-4dd5-ad1b-fc21a843c77b" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/27c97cdc-98c9-45de-8c7e-b6bd888bb6e7" width="300" />
 </p>
 
 </details>
