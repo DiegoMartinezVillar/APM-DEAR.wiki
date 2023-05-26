@@ -112,8 +112,8 @@ Add tracking:
 Side menu:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/855bdd08-8b22-4b4a-907e-5680cbba6f1e" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/70d87083-566a-48df-b11c-eda493e98d81" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/3dff8c06-4c93-4164-99f4-8c43931809e8" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/3c81ed55-ee72-4a69-8b37-a0adf8b21344" width="300" />
 </p>
 
 
