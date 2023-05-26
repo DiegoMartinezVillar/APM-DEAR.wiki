@@ -3,7 +3,7 @@
 The presence of multimedia elements in the application is limited to the use of the camera for scanning QR codes identifying the packages to be delivered:
 
 <p align="center">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/04a2b808-e0d9-43db-bb0e-9758888a39b0" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/04a2b808-e0d9-43db-bb0e-9758888a39b0" width="100" />
 </p>
 
 # Sensorics
@@ -22,7 +22,7 @@ Also, according to the following slide, the __camera__ and __microphone__ could 
 # Business Model (Lean Canvas)
 
 <p align="center">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/eb4155e5-76f0-4924-8b2b-8aad44ca9876" width="800" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/eb4155e5-76f0-4924-8b2b-8aad44ca9876" width="1000" />
 </p>
 
 # APK and Google Play 
