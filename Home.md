@@ -8,7 +8,7 @@ The tasks developed during the course are available in the following sections:
 
 - [Task 02: Target, market study & comms a](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-02:-Target,-market-study-&-comms-architecture)
 
-- [Task 03: Initial mockups](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-03:-Initial-mockups)
+- [Task 03: Initial mockups](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-03:-Mockups)
 
 - [Task 04: Editor UI screens](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-04:-Initial-editor-UI-screens)
 
