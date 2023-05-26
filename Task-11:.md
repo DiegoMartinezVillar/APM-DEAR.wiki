@@ -2,6 +2,13 @@
 
 # Sensorics
 
+- Gyroscope and rotation
+- Magnetometer (position)
+
+Also, according to the following slide, the camera and microphone could be considered sensors.
+
+![image](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/586b6d6f-6c25-4e96-80fd-fbbc84bfca36)
+
 # Minimum Viable Product (MVP)
 
 # Business Model (Lean Canvas)
