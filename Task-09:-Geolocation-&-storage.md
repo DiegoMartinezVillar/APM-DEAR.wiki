@@ -78,7 +78,7 @@ We implemented a Room Database for the back-end storage of the app, creating tab
 * Save confirmation signature in database, changing the state of the package to "DELIVERED".
 
 
-The signature is saved in the database in a Hexadecimal String (ByteArray) like in the screenshot below, showing the Room Database in the _App Inspection_ option.
+The signature is saved in the database in a Hexadecimal String (ByteArray) like in the screenshot below, which shows the Room Database in the _App Inspection_ option.
 
 ![Signature saved in Room database](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55807153/16d7e904-b31f-45f3-99ca-0c25ed7073e6)
 
