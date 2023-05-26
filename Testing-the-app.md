@@ -39,7 +39,14 @@ Using the current location button in a courier's map will also update the route 
 # Disclaimer
 There are certain aspects of the app that are implemented in a specific way on purpose:
 
+## Common
+
+## Client
+- 
+
 ## Courier
 - When a package confirmation is done, the package is no longer on the pending shipments activity, since its state has changed to delivered. However, to be able to test the app correctly, when the app is stopped and run again all packages will reset to their original state, so a previously confirmed package would be in delivery again.
+- All packages were created with the "LocalDate.now()" method from "Europe/Madrid"'s timezone, so they could be checked from the courier's pending shipment activity independently of the day they are accessed. Normally, the date would be different depending on the delivery estimation date.
+- In delivery details, the receiver's name and phone number are hardcoded. This could be changed in a future, adding said information to the Room database, but it was not deemed as a priority.
 - The map route to the package's destination could be updated with a coroutine every "n" seconds, but this was not implemented to avoid spending all the free credit for the Directions API.
 - Scanning packages does not do anything else but display the info the QR code contains. For unknown reasons, there are unusual moments when scanning a really big QR may be unsuccessful, so it is recommended to try again with a farther point of view, in case such thing happens.
