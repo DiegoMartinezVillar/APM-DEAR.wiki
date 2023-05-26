@@ -1,5 +1,7 @@
 # Multimedia elements
 
+The presence of multimedia elements in the application is limited to the use of the camera for scanning QR codes identifying the packages to be delivered:
+
 # Sensorics
 
 - **Gyroscope and rotation**: The use of the gyroscope and the rotation sensors would be desirable to know the physical orientation of the device for the delivery of packages with AR. However, as explained before, it has not been possible to implement this functionality, so it is a desirable but unimplemented use.
