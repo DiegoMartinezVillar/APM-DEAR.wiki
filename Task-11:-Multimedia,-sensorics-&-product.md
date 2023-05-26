@@ -19,8 +19,6 @@ Also, according to the following slide, the __camera__ and __microphone__ could 
   <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/586b6d6f-6c25-4e96-80fd-fbbc84bfca36" width="600" />
 </p>
 
-# Minimum Viable Product (MVP)
-
 # Business Model (Lean Canvas)
 
 # APK and Google Play 
