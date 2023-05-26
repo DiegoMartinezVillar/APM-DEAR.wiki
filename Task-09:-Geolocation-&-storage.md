@@ -81,4 +81,8 @@ We implemented a Room Database for the back-end storage of the app, creating tab
 
 The emails that can log in as Couriers have been restricted. To do this, we used the Room storage implementation and created a table that stores authorized emails for courier log in. In this way, a courier account will only be able to log in as a courier, not as a client.
 
+## New APK
+
+The APK has also been updated to include these new features. It is available [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/54c26a95138f1964b0d62c266d4f73d5ec669ea4/app/build/outputs/apk/debug/app-debug.apk).
+
 </details>
