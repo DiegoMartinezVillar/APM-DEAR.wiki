@@ -5,7 +5,7 @@
 - Gyroscope and rotation
 - Magnetometer (position)
 
-Also, according to the following slide, the camera and microphone could be considered sensors. We use the camera to scan QR codes for packages. The use of the microphone is given by the possibility of establishing a phone call between the courier and the client. However, it should be noted that this functionality is partially implemented, as the phone numbers are hardcoded and not stored in the database.
+Also, according to the following slide, the __camera__ and __microphone__ could be considered sensors. We use the camera to scan QR codes for packages. The use of the microphone is given by the possibility of establishing a phone call between the courier and the client. However, it should be noted that this functionality is partially implemented, as the phone numbers are ____hardcoded____ and not stored in the database.
 
 ![image](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/586b6d6f-6c25-4e96-80fd-fbbc84bfca36)
 
