@@ -42,6 +42,7 @@ There are certain aspects of the app that are implemented in a specific way on p
 
 ## Common
 - Despite both client and courier using the Google log in functionality, you cannot access the courier's side without a normal account and you cannot access the client's side with a courier's account.
+- When using dark mode, some companies' logos, (i.e., Amazon) may not be seen properly because the logo has black and the background is also black, so it blends into it.
 
 ## Client
 - In tracking details map, the courier's location is hardcoded, since obtaining real time location from another device was deemed as not currently possible. Normally, the courier's location would be updated periodically instead of a static marker.
