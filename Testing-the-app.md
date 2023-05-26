@@ -57,6 +57,9 @@ The Maps API key is using free credit from my personal account. The Maps Directi
 
 Using the current location button in a courier's map will also update the route to the package's destination. This is useful, since the location or the route could not be available in a certain moment.
 
+# Internationalization
+The application has been internationalised. In particular, English and Spanish languages are supported. This means that, depending on the language setting of the device, the application will be displayed correspondingly. If the device's language is not Spanish or English, the app will be displayed in English by default. With our current work, many other languages could be supported in the future, as Android Studio offers a very convenient way to add translations.
+
 # Disclaimer
 There are certain aspects of the app that are implemented in a specific way on purpose:
 
