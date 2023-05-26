@@ -46,7 +46,7 @@ The APK has also been updated to include these new features. It is available [he
 ***
 
 <details open>
-    <summary>Initial state</summary>
+    <summary>Final state</summary>
 
 # Final state
 
@@ -60,7 +60,7 @@ In CourierTrackingDetailsMap, all delivery packages are displayed and a route fr
 ## Storage
 
 ```diff
-María
+-María
 ```
 ### QR Scan functionality implemented (Issue [#40](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/40)).
 
