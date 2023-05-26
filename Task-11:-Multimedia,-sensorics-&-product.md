@@ -2,8 +2,9 @@
 
 # Sensorics
 
-- Gyroscope and rotation
-- Magnetometer (position)
+- Gyroscope and rotation: The use of the gyroscope and the rotation sensors would be desirable to know the physical orientation of the device for the delivery of packages with AR. However, as explained before, it has not been possible to implement this functionality, so it is a desirable but unimplemented use.
+
+- Magnetometer (position): The physical location of the device must be known in order to plot delivery routes.
 
 Also, according to the following slide, the __camera__ and __microphone__ could be considered sensors. We use the camera to scan QR codes for packages. The use of the microphone is given by the possibility of establishing a phone call between the courier and the client. However, it should be noted that this functionality is partially implemented, as the phone numbers are _hardcoded_ and not stored in the database.
 
