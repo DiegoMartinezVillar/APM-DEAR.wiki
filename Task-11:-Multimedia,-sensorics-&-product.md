@@ -14,7 +14,10 @@ The presence of multimedia elements in the application is limited to the use of 
 
 Also, according to the following slide, the __camera__ and __microphone__ could be considered sensors. We use the camera to scan QR codes for packages. The use of the microphone is given by the possibility of establishing a phone call between the courier and the client. However, it should be noted that this functionality is partially implemented, as the phone numbers are _hardcoded_ and not stored in the database.
 
-![image](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/586b6d6f-6c25-4e96-80fd-fbbc84bfca36)
+
+<p align="center">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/586b6d6f-6c25-4e96-80fd-fbbc84bfca36" width="600" />
+</p>
 
 # Minimum Viable Product (MVP)
 
