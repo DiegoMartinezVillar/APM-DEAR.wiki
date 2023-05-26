@@ -40,3 +40,6 @@ Since there was not enough time to implement all desired features, a chart was d
 From this chart, all functionalities in purple were deemed as important and were prioritized. All of them were finally implemented, except for *Sort deliveries*, which was partially implemented to only show the current day deliveries.
 
 It is worth noting that, despite being an almost core functionality of the app, the *AR delivery* feature is not possible to implement, at least to this date. This functionality was intended to enable the usage of augmented reality navigation, embedded in our own map like Google Maps does. However, this is not available for general use with ARCore yet. Google Maps allows enabling a button to use their own Live View, but it just redirects the user to their own app, so that option was discarded.
+
+# Testing the app
+To check how to test the app functionalities, refer to [Testing the app](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Testing-the-app).
