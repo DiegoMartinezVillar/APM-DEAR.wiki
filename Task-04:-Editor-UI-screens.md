@@ -116,8 +116,6 @@ Tracking details:
 </p>
 
 Tracking details map:
-![MicrosoftTeams-image (20)]()
-![MicrosoftTeams-image (19)]()
 
 <p float="left">
   <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/696d0978-0e10-4b40-bdd8-4c1caf451c33" width="300" />
@@ -127,15 +125,15 @@ Tracking details map:
 Side menu:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/057eb013-4983-4726-be24-f6226f108b66" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/9a94884f-5d4b-4f1c-86bc-ea471d61e486" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/ca33b176-4b54-4040-869f-961ac9924184" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/8c3dac6d-3142-4c70-8e3e-756b2d249c04" width="300" />
 </p>
 
 Profile:
 
 <p float="left">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/a8138114-372e-4751-978a-89bab8e6abad" width="300" />
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/98e2ef5c-1872-4fd6-ac70-1746cf3ae92c" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/c60896f1-59bd-4f05-8761-29202da10013" width="300" />
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/71774266/39388a18-c15e-4edb-8c79-5c40264e22e7" width="300" />
 </p>
 
 ## Courier
