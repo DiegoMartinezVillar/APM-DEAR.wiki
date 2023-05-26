@@ -57,32 +57,25 @@ In ClientTrackingDetailsMap, the selected package is displayed and a route from 
 
 In CourierTrackingDetailsMap, all delivery packages are displayed and a route from the current location to the delivery destination is drawn.
 
-## Storage
 
-```diff
--María
-```
-### QR Scan functionality implemented (Issue [#40](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/40)).
+### Storage (Issue [#43](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/43))
 
-The scanner can be tested with the following QR codes:
+We implemented a Room Database for the back-end storage of the app, creating tables for the packages, deliveries and courier, with the corresponding DAO and Repository files. The app is preloaded with some packages, available in the file [AppDatabase.kt](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/master/app/src/main/java/ensemble/dear/database/AppDatabase.kt). The following functionalities are implemented:
 
-<img src="https://user-images.githubusercontent.com/71774266/236280999-eac04c87-8b7e-4f7e-99bc-05b1035842d2.png" width="200" height="200">
-<img src="https://user-images.githubusercontent.com/71774266/236281143-21ba3b83-33e5-47a2-9186-eee94e2c2c0f.png" width="200" height="200">
+#### Client
 
-In this case, a popup window is shown for each of the QRs on screen. Both popups might overlap, so one is shown on top of the other and the top one is removed when tapped outside of itself.
+* Add new Tracking for an existing Package, including its number and an alias selected by the client.
+* Display current trackings for the client in scrollable list.
+* Delete tracking for the client, updating their list of current trackings.
+* Display data of selected tracking in the client's list of current trackings, in all screens where it's necessary (detail page, detail with map page).
+* Display past trackings for the client in scrollable list, including only the ones that were tracked in the app before.
 
+#### Courier
 
-### CRUD Tracking (Issue [#43](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/43))
+* Display today's pending shipments for the courier in scrollable list. 
+* Display data of selected shipment in the courier's list of pending shipments, in all screens where it's necessary (detail page, detail with map page, delivery confirmation page).
+* Display past deliveries done by the courier in scrollable list.
+* Save confirmation signature in database, changing the state of the package to "DELIVERED".
 
-We implemented a Room Database for the back-end storage of the app, creating tables for the packages, company and client. Some CRUD functionality was implemented, like the list view of some preloaded packages.
-
-
-### Courier auth implemented (Issue [#39](https://github.com/DiegoMartinezVillar/APM-DEAR/issues/39))
-
-The emails that can log in as Couriers have been restricted. To do this, we used the Room storage implementation and created a table that stores authorized emails for courier log in. In this way, a courier account will only be able to log in as a courier, not as a client.
-
-## New APK
-
-The APK has also been updated to include these new features. It is available [here](https://github.com/DiegoMartinezVillar/APM-DEAR/blob/54c26a95138f1964b0d62c266d4f73d5ec669ea4/app/build/outputs/apk/debug/app-debug.apk).
 
 </details>
