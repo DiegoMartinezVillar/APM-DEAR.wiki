@@ -27,10 +27,19 @@ The app has available the following packages:
 | 123456789 | In delivery  | Aliexpress |
 
 These packages can be checked from the client side adding them as trackings using the tracking code.
-A courier will automatically be able to see the pending deliveries for the current day.
+A courier will automatically be able to see the packages with state "in delivery" for the current day.
 
 ## Google Maps
 Using the app from the generated APK or from the Play Store enables you to use Google Maps it without further actions. However, if the code is downloaded, you might need to manually put the Maps API key into your local.properties file. This API key will only be sent to the professor's email, so it is not used maliciously.
 
-# Disclaimer
 The Maps API key is using free credit from my personal account. The Maps Directions API costs 5.00 USD per 1000 queries, so it should be hard to use all the credit, but try not to overexert the API usage.
+
+Using the current location button in a courier's map will also update the route to the package's destination. This is useful, since the location or the route could not be available in a certain moment.
+
+# Disclaimer
+There are certain aspects of the app that are implemented in a specific way on purpose:
+
+## Courier
+- When a package confirmation is done, the package is no longer on the pending shipments activity, since its state has changed to delivered. However, to be able to test the app correctly, when the app is stopped and run again all packages will reset to their original state, so a previously confirmed package would be in delivery again.
+- The map route to the package's destination could be updated with a coroutine every "n" seconds, but this was not implemented to avoid spending all the free credit for the Directions API.
+- Scanning packages does not do anything else but display the info the QR code contains. For unknown reasons, there are unusual moments when scanning a really big QR may be unsuccessful, so it is recommended to try again with a farther point of view, in case such thing happens.
