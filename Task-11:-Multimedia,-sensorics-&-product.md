@@ -2,6 +2,9 @@
 
 The presence of multimedia elements in the application is limited to the use of the camera for scanning QR codes identifying the packages to be delivered:
 
+
+https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/04a2b808-e0d9-43db-bb0e-9758888a39b0
+
 # Sensorics
 
 - **Gyroscope and rotation**: The use of the gyroscope and the rotation sensors would be desirable to know the physical orientation of the device for the delivery of packages with AR. However, as explained before, it has not been possible to implement this functionality, so it is a desirable but unimplemented use.
