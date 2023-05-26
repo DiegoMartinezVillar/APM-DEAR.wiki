@@ -29,6 +29,26 @@ The app has available the following packages:
 These packages can be checked from the client side adding them as trackings using the tracking code.
 A courier will automatically be able to see the packages with state "in delivery" for the current day.
 
+The signature is saved in the database in a Hexadecimal String (ByteArray) like in the screenshot below, which shows the Room Database via the _App Inspection_ option.
+
+## Signature
+
+This is the state of the database when confirming the delivery.
+![Signature saved in Room database](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55807153/16d7e904-b31f-45f3-99ca-0c25ed7073e6)
+
+The signature is stored but not used in the app. However, it can be transformed back into the original signature taking the string, converting it to Base64 and converting its output to an image. For example, [this website](https://cryptii.com/pipes/base64-to-hex) allows an input of hexadecimal string (which represents the image bytes) in the right column, transforming it to Base64 in the left column. That Base64 text can in turn be converted through [this other website](https://codebeautify.org/base64-to-image-converter) to the original image, as shown in the image below.
+
+<p align="center">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55807153/ad9c7584-bde1-4756-8219-f82eb2a3c183" width="500" />
+</p>
+
+Another possible page for the conversion is [this codepen](https://codepen.io/abdhass/full/jdRNdj), that transforms a hexadecimal string directly to the corresponding image, producing the same output as the other websites.
+
+
+<p align="center">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55807153/5968597e-9ab8-4661-a394-027e1c832425" width="500" />
+</p>
+
 
 ## Google Maps
 Using the app from the generated APK or from the Play Store enables you to use Google Maps it without further actions. However, if the code is downloaded, you might need to manually put the Maps API key into your local.properties file. This API key will only be sent to the professor's email, so it is not used maliciously.
