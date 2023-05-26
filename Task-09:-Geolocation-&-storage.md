@@ -75,7 +75,7 @@ We implemented a Room Database for the back-end storage of the app, creating tab
 * Display today's pending shipments for the courier in scrollable list. 
 * Display data of selected shipment in the courier's list of pending shipments, in all screens where it's necessary (detail page, detail with map page, delivery confirmation page).
 * Display past deliveries done by the courier in scrollable list.
-* Save confirmation signature in database, changing the state of the package to "DELIVERED". For more details on this, check the [Testing the app](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Testing-the-app) page.
+* Save confirmation signature in database, changing the state of the package to "DELIVERED". For more details on this, check the [Testing the app](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Testing-the-app#signature) page.
 
 
 </details>
