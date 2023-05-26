@@ -75,26 +75,7 @@ We implemented a Room Database for the back-end storage of the app, creating tab
 * Display today's pending shipments for the courier in scrollable list. 
 * Display data of selected shipment in the courier's list of pending shipments, in all screens where it's necessary (detail page, detail with map page, delivery confirmation page).
 * Display past deliveries done by the courier in scrollable list.
-* Save confirmation signature in database, changing the state of the package to "DELIVERED".
-
-
-The signature is saved in the database in a Hexadecimal String (ByteArray) like in the screenshot below, which shows the Room Database via the _App Inspection_ option.
-
-![Signature saved in Room database](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55807153/16d7e904-b31f-45f3-99ca-0c25ed7073e6)
-
-The signature is stored but not used in the app. However, it can be transformed back into the original signature taking the string, converting it to Base64 and converting its output to an image. For example, [this website](https://cryptii.com/pipes/base64-to-hex) allows an input of hexadecimal string (which represents the image bytes) in the right column, transforming it to Base64 in the left column. That Base64 text can in turn be converted through [this other website](https://codebeautify.org/base64-to-image-converter) to the original image, as shown in the image below.
-
-<p align="center">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55807153/ad9c7584-bde1-4756-8219-f82eb2a3c183" width="500" />
-</p>
-
-Another possible page for the conversion is [this codepen](https://codepen.io/abdhass/full/jdRNdj), that transforms a hexadecimal string directly to the corresponding image, producing the same output as the other websites..
-
-
-<p align="center">
-  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55807153/5968597e-9ab8-4661-a394-027e1c832425" width="500" />
-</p>
-
+* Save confirmation signature in database, changing the state of the package to "DELIVERED". For more details on this, check the [Testing the app](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Testing-the-app) page.
 
 
 </details>
