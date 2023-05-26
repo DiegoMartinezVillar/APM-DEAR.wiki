@@ -161,7 +161,8 @@ All these applications are similar in their basic functionalities. deAR provides
 ## Communications architecture
 The final approach was the following:
 
-![comms_architecture]()
+![coms_arquitect](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/1d7389c7-4c7d-4a93-b488-14ae3f8e1e31)
+
 
 The system is designed to communicate with two types of users, couriers and package recipients.
 
