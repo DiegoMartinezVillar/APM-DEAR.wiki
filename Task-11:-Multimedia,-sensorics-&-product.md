@@ -2,7 +2,9 @@
 
 The presence of multimedia elements in the application is limited to the use of the camera for scanning QR codes identifying the packages to be delivered:
 
-![image](https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/04a2b808-e0d9-43db-bb0e-9758888a39b0)
+<p align="center">
+  <img src="https://github.com/DiegoMartinezVillar/APM-DEAR/assets/55492981/04a2b808-e0d9-43db-bb0e-9758888a39b0" width="300" />
+</p>
 
 # Sensorics
 
