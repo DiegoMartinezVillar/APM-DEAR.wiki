@@ -10,7 +10,7 @@ The tasks developed during the course are available in the following sections:
 
 - [Task 03: Initial mockups](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-03:-Mockups)
 
-- [Task 04: Editor UI screens](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-04:-Initial-editor-UI-screens)
+- [Task 04: Editor UI screens](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-04:-Editor-UI-screens)
 
 - [Task 05: UI navigation](https://github.com/DiegoMartinezVillar/APM-DEAR/wiki/Task-05:-Initial-UI-navigation)
 
